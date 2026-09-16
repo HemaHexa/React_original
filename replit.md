@@ -1,6 +1,6 @@
-# [Project name]
+# REMIC Intelligence Platform
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+An enterprise REMIC document intelligence workspace for reviewing extracted securitization fields, mappings, analytics, and AI-assisted analysis.
 
 ## Run & Operate
 
@@ -9,7 +9,7 @@ _Replace the heading above with the project's name, and this line with one sente
 - `pnpm run build` — typecheck + build all packages
 - `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
 - `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- Required env: `DATABASE_URL` — Postgres connection string for the shared database package; the current REMIC API uses an in-memory mock data store as requested.
 
 ## Stack
 
@@ -22,15 +22,23 @@ _Replace the heading above with the project's name, and this line with one sente
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/remic-intelligence/` — React/Vite application with the dashboard, extract review, field mapping review, and analyst assistant routes.
+- `artifacts/api-server/src/routes/remic.ts` — in-memory REMIC deal, extract, mapping, dashboard, and chat API.
+- `lib/api-spec/openapi.yaml` — source of truth for the typed REMIC API contract.
+- `attached_assets/177oc.llm.fields_1789535624090.json` — uploaded field schema and Series 177 extraction used to ground the mock data.
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- The first deal detail is grounded in the uploaded Freddie Mac Series 177 extract, including the ten extracted classes, coupons, principal types, CUSIPs, dates, and source references.
+- The API remains in-memory for this first build so the full review experience works without introducing persistence before the extraction pipeline is connected.
+- OpenAPI is the single API contract and generated React Query/Zod helpers are used by both the frontend and backend.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- Overview dashboard with portfolio metrics, processing volume, issuer mix, mortgage mix, and recent deal activity.
+- Extract review with search, category context, confidence scores, source references, and selected-deal document context.
+- Mapping review with mapped/pending quality states and source-to-normalized field relationships.
+- Analyst assistant with mocked grounded answers, confidence, citations, and retrieved record context.
 
 ## User preferences
 

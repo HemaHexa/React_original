@@ -1,0 +1,1626 @@
+Freddie 
+Offering Circular Supplement 
+(To Offering Circular Dated December 12, 1988)  Mac 
+
+$400,000,000 
+
+Federal Home Loan  Mortgage Corporation 
+
+Multiclass Mortgage Participation Certificates (Guaranteed), Series 177 
+The Multiclass Mortgage Participation Certificates (Guaranteed), Series 177 (the "Multiclass PCs"), will represent beneficial ownership interests 
+in a pool (the "Multiclass PC Pool") to be formed by the Federal Home Loan Mortgage Corporation ("Freddie Mac"). The Multiclass PC Pool 
+will consist of Freddie Mac Mortgage Participation Certificates (Guaranteed) ("PCs") and/or Freddie Mac Giant Mortgage Participation Certificates 
+(Guaranteed) ("Giant PCs") and a cash deposit as described herein. The PCs represent undivided interests in discrete pools consisting of 
+specified fixed-rate, first lien, residential mortgages or participations therein purchased by Freddie Mac. The Giant PCs represent beneficial 
+ownership interests in discrete pools consisting of specified PCs and/or Giant PCs. 
+Freddie Mac guarantees to each Holder (as defined herein) of a Regular Class PC (as defined herein) the timely payment of interest at the 
+applicable Multiclass PC interest rate (the "Multiclass PC Coupon") on such Holder's Regular Class PC, except in the case of the Class 177-1 
+Multiclass PCs, which will be Principal Only PCs, and to each Holder of a Class 177-R Multiclass PC the timely payment of interest as provided 
+herein. Freddie Mac also guarantees to each Holder the payment of the principal amount of such Holder's Multiclass PC as payments are 
+required to be made on the PCs and/or Giant PCs in accordance with their respective terms, as described herein. 
+Interest, if any, on each Class of Multiclass PCs will be passed through monthly on each Payment Date, commencing August 15, 1990. Interest 
+will accrue on the Multiclass PCs from the 15th day of the second month preceding the month in which the related Payment Date occurs to 
+the 15th day of the month preceding the month in which such Payment Date occurs (an "Interest Accrual Period"). See "Description of the 
+Multiclass PCs-Payments of Interest" herein. Principal payments will be made on the Multiclass PCs as described herein. The Class 177-B, 
+Class 177-C, Class 177-D, Class 177-E, Class 177-F and Class 177-G Multiclass PCs will be "Targeted Amortization PCs." The Class 177-H 
+Multiclass PCs will be "Retail Class PCs." Beneficial owners of the Class 177-H Multiclass PCs will receive principal payments in accordance 
+with the priorities and limitations described herein. See "Description of the Multiclass PCs-Payments of Principal" and "-The Retail Class 
+PCs" herein. 
+An election will be made to treat the Multiclass PC Pool as a "real estate mortgage investment conduit" ("REMIC") pursuant to the Internal 
+Revenue Code of 1986, as amended (the "Code"). All  of Multiclass PCs will be regular interests, except the Class 177-R Multiclass 
+PCs, which Class will be a residual interest. The Class 177-R Multiclass PCs will be subject to certain transfer restrictions. See "Certain 
+Federal Income Tax Consequences-Transfers of Residual Class PCs" in the Multiclass PC Offering Circular. 
+This Offering Circular Supplement and the other documents included herewith should be read in conjunction with Freddie Mac's Information 
+Statement dated March 30, 1990, its Information Statement Supplement dated May 11, 1990, any other supplements to such Information 
+Statement and its Giant PC Offering Circular, which documents are available as described herein. 
+
+THE OBLIGATIONS OF FREDDIE MAC UNDER ITS GUARANTEE OF THE MULTICLASS PCS ARE OBLIGATIONS OF FREDDIE MAC ONLY AND ARE NOT BACKED 
+  BY THE FULL FAITH AND CREDIT OF THE UNITED STATES. INCOME ON THE MULTICLASS PCS HAS NO EXEMPTION UNDER FEDERAL LAW FROM 
+  FEDERAL, STATE OR LOCAL TAXATION. THE MULTICLASS PCS ARE EXEMPT FROM THE REGISTRATION REQUIREMENTS OF THE SECURITIES 
+  ACT OF 1933 AND ARE "EXEMPTED SECURITIES" WITHIN THE MEANING OF THE SECURITIES EXCHANGE ACT OF 1934. 
+  Original  Multiclass 
+  Principal  PC  Final  Price to  CUSIP 
+  Amount (1)  Coupon  Payment Date (2)  Public (3X4)  Number 
+Class 177-A  $58,690,000  9.00%  April 15, 2006  99.421875% 3129036L 6 
+Class 177-B  $68,640,000  9.00%  February 15, 2012  98.468750% 3129036M4 
+Class 177-C  $56,530,000  9.00%  February 15, 2015  96.890625% 3129036N2 
+Class 177-D  $35,170,000  9.00%  July 15, 2016  95.406250% 3129036P 7 
+Class 177-E  $82,300,000  9.00%  October 15, 2019  94.265625% 3129036Q5 
+Class 177-F  $34,528,800  8.50%  July 15, 2021  89.046875% 3129036T 9 
+Class 177-G  $23,019,200  9.75%  July 15, 2021  98.437500% 3129036V 4 
+Class 177-H  $40,000,000  9.25%  July 15, 2021  100.000000% 3129036U6 
+Class 177- 1  $ 1,111,200  (5)  July 15, 2021  (6)  3129036R3 
+Class 177-R  $  10,800  (7)  July 15, 2021  3129036S 1 
+(1) Subject to increase as provided herein. 
+(2) Determined as described herein. 
+(3) Plus accrued interest, if any, on the Regular Class PCs from June 15, 1990. 
+(4) At the commencement of the public offering of the Multiclass PCs, the Regular Class PCs (other than the Class 177-1 Multiclass PCs) were being offered by 
+  Prudential-Bache Securities Inc. at the prices set forth above. No assurance can be given, however, that any sales thereof subsequent to the commencement 
+  of the public offering will be effected at such prices. 
+(5) The Class 177-I Multiclass PCs will be Principal Only PCs and will not bear interest. 
+(6) The Class 177-I and Class 177-R Multiclass PCs are being offered by Prudential-Bache Securities Inc. from time to time in negotiated transactions at varying 
+  prices to be determined at the time of sale. 
+(7) The Class 177-R Multiclass PCs will receive interest as described herein. 
+  The Multiclass PCs are offered by Prudential-Bache Securities Inc. when, as and if issued and subject to delivery by Freddie Mac and 
+acceptance by Prudential-Bache Securities Inc., to prior sale and to withdrawal, cancellation or modification of the offer without notice. It is 
+expected that the Regular Class PCs (other than the Class 177-H Multiclass PCs), in book-entry form, will be available for deposit at any 
+Federal Reserve Bank on or about June 27, 1990, that delivery of the Class 177-H Multiclass PCs will be made through the book-entry facilities 
+of The Depository Trust Company on or about such date and that delivery of the Class 177-R Multiclass PCs, in certificated form, will be made 
+at the offices of Prudential-Bache Securities Inc., 100 Gold Street, New York, New York on or about such date. 
+
+  Prudential-Bache Capital Funding 
+May 17, 1990
+
+The yield to investors in each Class of the Multiclass PCs may be sensitive in varying degrees to the 
+rate of principal payments (including prepayments) on the mortgages and mortgage participations underlying 
+ the PCs and/or Giant PCs (the "Mortgages"). The Mortgages may be prepaid at any time without penalty 
+and the rate of principal payments may fluctuate significantly from time to time. An investor in the Multiclass 
+ PCs should consider the associated risks, including, in the case of any Multiclass PCs purchased at a discount 
+(especially the Class 177-I Multiclass PCs), the risk that a slower than anticipated rate of principal payments 
+ could result in an actual yield to such investor that is lower than the anticipated yield and, in the case of any 
+ Multiclass PCs purchased at a premium, the risk that a faster than anticipated rate of principal payments 
+could result in an actual yield to such investor that is lower than the anticipated yield. See "Description of 
+the Multiclass PCs-Prepayment and Yield Considerations and Risks" herein. 
+  Freddie Mac expects to acquire the PCs and/or Giant PCs from Prudential-Bache Securities Inc. on 
+or about June 27, 1990, on which date Freddie Mac expects to form the Multiclass PC Pool and to sell the 
+Multiclass PCs to Prudential-Bache Securities Inc. See "Plan of Distribution" herein. 
+  Prudential-Bache Securities Inc. intends to make a secondary market in the Multiclass PCs but has no 
+obligation to do so. There is no assurance that such a secondary market will develop or, if it develops, that 
+it will continue. 
+  In connection with the offering of the Multiclass PCs, Prudential-Bache Securities Inc. may over-allot 
+or effect transactions which stabilize or maintain the market prices of certain  of the Multiclass PCs 
+of this or other Series, Freddie Mac Funding Note Pass Through Certificates, Freddie Mac Collateralized 
+Mortgage Obligations, other Freddie Mac debt securities, Freddie Mac Mortgage Participation Certificates 
+and Freddie Mac Giant Mortgage Participation Certificates at levels other than those which might otherwise 
+prevail in the open market. Such stabilizing, if commenced, may be discontinued at any time. 
+
+  This Offering Circular Supplement does not contain complete information about the Multiclass PCs. 
+Additional information is contained in Freddie Mac's Multiclass Mortgage Participation Certificates Offering 
+Circular dated December 12, 1988 (the "Multiclass PC Offering Circular"). Investors should purchase 
+Multiclass PCs only after reading this Offering Circular Supplement, the Multiclass PC Offering Circular, 
+Freddie Mac's Mortgage Participation Certificates Offering Circular dated June 30, 1989 (the "PC Offering 
+Circular"), Freddie Mac's Giant Mortgage Participation Certificates Offering Circular dated October 2, 1989 
+(the "Giant PC Offering Circular") and Freddie Mac's Information Statement dated March 30, 1990, its 
+Information Statement Supplement dated May 11, 1990 and any other supplements to such Information 
+Statement.  The Giant PC Offering Circular, such Information Statement, such Information Statement 
+Supplement and such other supplements are incorporated herein by reference and may be obtained from 
+Freddie Mac by writing or calling its Investor Inquiry Department at P.O. Box 4112, Reston, Virginia 
+22090 (outside Washington, D.C. metropolitan area, telephone 800/336-FMPC; within Washington, D.C. 
+metropolitan area, telephone 703/759-8160). Such documents may also be obtained from Prudential-Bache 
+Securities Inc. by writing or calling its Registration Department at 199 Water Street, New York, New York 
+10292 (telephone 212/214-1699), Attn: Stacy-Ann Hallis. 
+
+  S-2
+
+DESCRIPTION OF THE MULTICLASS PCS 
+
+General 
+
+  The Multiclass PCs will represent beneficial ownership interests in the Multiclass PC Pool, consisting 
+of (i) the PCs and/or Giant PCs described below and (ii) a non-interest bearing cash deposit of $999.99 
+available to be applied, to the extent necessary, to certain payments on the Class 177-H Multiclass PCs 
+(the "Retail Class Cash Deposit"). See "The PCs and Giant PCs" herein. The Multiclass PCs will have 
+the Class designations, original principal amounts, Multiclass PC Coupons, if any (or, in the case of the 
+Class 177-R Multiclass PCs, the method of determining interest payments in respect thereof ), and Final 
+Payment Dates set forth on the cover page hereof or elsewhere herein. The Class 177-A, Class 177-B, Class 
+177-C, Class 177-D, Class 177-E, Class 177-F, Class 177-G, Class 177-H and Class 177-I Multiclass PCs 
+will be Regular Class PCs. The Class 177-R Multiclass PCs will be Residual Class PCs. The Multiclass 
+PCs will be sold under the terms of the Multiclass Mortgage Participation Certificate Agreement, dated as 
+of December 12, 1988 and included in the Multiclass PC Offering Circular as Exhibit A, and a Terms 
+Supplement to be dated June 27, 1990 (together, the "Multiclass PC Agreement"). The Terms Supplement 
+will establish the Multiclass PC Pool and will set forth the specific terms applicable to the Series 177 
+Multiclass PCs. The material provisions of the Terms Supplement are described herein. 
+  Prior to the formation of the Multiclass PC Pool, Freddie Mac and Prudential-Bache Securities Inc. 
+may agree to increase the original principal amounts of the  of Multiclass PCs. In the event of any 
+such increase, the Multiclass PCs will have the same characteristics as described herein, except (i) the 
+original principal amounts of the  of Multiclass PCs, (ii) the amounts available for payments of 
+principal on the Class 177-H Multiclass PCs shown in Table 1 under "The Retail Class PCs-Certain 
+Principal Payment Considerations" herein and (iii) the "Targeted Amounts" for the  of Targeted 
+Amortization PCs shown in Table 2 under "Payments of Principal" herein will increase, in each case by 
+the same proportion. Any increases referred to in clauses (i) and (iii) above will be reflected in the Terms 
+Supplement. 
+  A copy of the Terms Supplement may be obtained on or after June 27, 1990 by writing or calling the 
+Investor Inquiry Department at Freddie Mac at the address or telephone numbers set forth on page S-2. 
+Holders (as defined below) and anyone having a beneficial interest in the Multiclass PCs should refer to 
+the Multiclass PC Agreement for a complete description of their rights and obligations and the rights and 
+obligations of Freddie Mac with respect to the Multiclass PCs. Each Holder and each beneficial owner of 
+a Multiclass PC acquires such Multiclass PC subject to all the terms and conditions of the Multiclass PC 
+Agreement, including the Terms Supplement. 
+
+Form of Multiclass PCs; Holders 
+  The Class 177-A, Class 177-B, Class 177-C, Class 177-D, Class 177-E, Class 177-F, Class 177-G and 
+Class 177-I Multiclass PCs will be issued and may be transferred by Holders only on the book-entry system 
+of a Federal Reserve Bank. The Class 177-H Multiclass PCs will be represented by a single certificate to 
+be registered at all times in the name of the nominee of the Depository (as defined below), which Depository 
+will maintain the Class 177-H Multiclass PCs through its book-entry facilities. See "The Retail Class PCs- 
+Form of Class 177-H Multiclass PCs" herein. The Class 177-R Multiclass PCs will be issued, and may be 
+held of record, only in certificated form. The Class 177-R Multiclass PCs will be transferable and 
+exchangeable at the office of Texas Commerce Bank National Association (the "Registrar"), which has been 
+designated by Freddie Mac as its agent for such purpose. 
+  The entities whose names appear on the book-entry records of a Federal Reserve Bank as the entities 
+for whose accounts Regular Class PCs (other than the Class 177-H Multiclass PCs) have been deposited, 
+the entity acting as nominee for the Depository in holding the Class 177-H Multiclass PCs in certificated 
+form and the entities whose names appear on the records of the Registrar as the registered holders of Class 
+177-R Multiclass PCs are referred to herein as "Holders." See "Description of Multiclass PCs-Form of 
+Multiclass PCs, Holders, Minimum Principal Amounts and Transfers" in the Multiclass PC Offering 
+Circular and "The Retail Class PCs-Form of Class 177-H Multiclass PCs" herein. 
+
+  S-3
+
+Minimum Principal Amounts and Transfers 
+  The Regular Class PCs (other than the Class 177-H Multiclass PCs) will be issued and must be 
+maintained and transferred in minimum original principal amounts of $1 and additional increments of $1. 
+ The Class 177-H Multiclass PCs will be issued and must be maintained and transferred on the book-entry 
+ records of the Depository and of its participating firms in original principal amounts of $1,000 and integral 
+ multiples thereof. The Class 177-R Multiclass PCs will be issued and must be maintained and transferred 
+in minimum original principal amounts of $1,000 and additional increments of $1. See "Description of 
+ Multiclass PCs-Form of Multiclass PCs, Holders, Minimum Principal Amounts and Transfers" in the 
+ Multiclass PC Offering Circular and "The Retail Class PCs-Form of Class 177-H Multiclass PCs" herein. 
+
+The Retail Class PCs 
+  The Class 177-H Multiclass PCs will be Retail Class PCs. 
+
+  Form of Class 177-H Multiclass PCs 
+  The Class 177-H Multiclass PCs will be represented by a single certificate to be registered at all times 
+in the name of the nominee of The Depository Trust Company or any successor depository selected or 
+approved by Freddie Mac (the "Depository"). The Depository Trust Company, which is a New York- 
+chartered limited purpose trust company, performs services for its participants. The Depository will 
+maintain the Class 177-H Multiclass PCs in integral multiples of $1,000 through its book-entry facilities. 
+In accordance with its normal procedures, the Depository is expected to record the positions held by each 
+Depository participant in the Class 177-H Multiclass PCs, whether held for its own account or as a nominee 
+for another person. The Registrar will act as paying agent for, and perform certain administrative functions 
+with respect to, the Class 177-H Multiclass PCs. 
+  No person acquiring a beneficial ownership interest in the Class 177-H Multiclass PCs (a "beneficial 
+owner") will be entitled to receive a certificate representing such Multiclass PC. A beneficial owner's 
+ownership of Class 177-H Multiclass PCs will be recorded, in integral multiples of $1,000, on the records 
+of the brokerage firm, bank, thrift institution or other financial intermediary (a "financial intermediary") 
+that maintains such owner's account for such purpose. In turn, the financial intermediary's record ownership 
+of such Multiclass PCs will be recorded, in integral multiples of $1,000, on the records of the Depository 
+(or of a Depository participating firm that acts as agent for the financial intermediary if such intermediary 
+is not a Depository participant). Therefore, the beneficial owner must rely on the foregoing arrangements 
+to evidence beneficial ownership of a Class 177-H Multiclass PC. Beneficial ownership of a Class 177-H 
+Multiclass PC may be transferred only by compliance with the procedures of the beneficial owner's financial 
+intermediary and of Depository participants. In general, beneficial ownership of a Class 177-H Multiclass 
+PC will be subject to the rules, regulations and procedures governing the Depository and Depository 
+participants as in effect from time to time. 
+  Method of Payment 
+  Each payment of principal and interest on the Class 177-H Multiclass PCs will be paid by the Registrar 
+to the Depository in immediately available funds. The Depository will be responsible for crediting the 
+amount of such payments to the accounts of the applicable Depository participants entitled thereto, in 
+accordance with the Depository's normal procedures, which currently provide for payments in next-day 
+funds settled through the New York Clearing House. Each Depository participant and financial intermediary 
+will be responsible for disbursing such payments to the beneficial owners of the Class 177-H Multiclass 
+PCs that it represents. 
+  Class 177-H Principal Payments 
+
+  Payments of principal on the Class 177-H Multiclass PCs ("Class 177-H Principal Payments") on any 
+Payment Date will be made, in each case in integral multiples of $1,000, in accordance with the priorities 
+and limitations set forth below. The Registrar or the Depository, as provided below, will determine the 
+aggregate Class 177-H Principal Payments to be made on Class 177-H Multiclass PCs held for the account 
+
+  S-4
+
+of each Depository participant. Each Depository participant and each financial intermediary will in turn 
+determine the Class 177-H Principal Payments to be made on the Class 177-H Multiclass PCs held for the 
+account of each beneficial owner that it represents. 
+
+  A. Rounding of Class 177-H Principal Payments.  On each Payment Date on which amounts are 
+available for the payment of principal on the Class 177-H Multiclass PCs (as described in "Payments of 
+ Principal" herein), the aggregate amount allocable to such payment will be rounded upward as necessary, 
+to an amount equal to an integral multiple of $1,000. Such rounding will be accomplished on the first 
+Payment Date on which Class 177-H Principal Payments are made by withdrawing from the Retail Class 
+Cash Deposit the amount of funds, if any, needed to round the amount otherwise available for such 
+ payments upward to the next higher integral multiple of $1,000. On each succeeding Payment Date on 
+ which Class 177-H Principal Payments are to be made, the aggregate amount allocable to the Class 177-H 
+ Multiclass PCs will be applied first to repay any funds withdrawn from the Retail Class Cash Deposit on 
+the prior Payment Date, and then the remainder of such allocable amount, if any, will be similarly rounded 
+upward and applied as Class 177-H Principal Payments; this process will continue on succeeding Payment 
+Dates until the principal amount of such Class has been reduced to zero. Thus, the aggregate Class 177-H 
+Principal Payments on any Payment Date may be slightly more or less than would be the case in the 
+absence of such rounding procedures, but such difference will be no more than $999.99 on any Payment 
+Date; in any event, the sum of all Class 177-H Principal Payments made through any Payment Date will 
+be no less than such sum would have been in the absence of such rounding procedures. 
+
+  B. Class 177-H Principal Payment Requests. A beneficial owner of Class 177-H Multiclass PCs may 
+request that all or part of such owner's Class 177-H Multiclass PCs receive Class 177-H Principal Payments, 
+in integral multiples of $1,000, on the earliest possible Payment Date, subject to the priorities and 
+limitations described below. Any request for a Class 177-H Principal Payment must be submitted to the 
+financial intermediary that maintains the beneficial owner's Class 177-H Multiclass PCs. The financial 
+intermediary must in turn make the request in writing to the Depository. Upon the receipt of a request, 
+the Depository will date and time stamp such request and forward it to the Registrar. The exact procedures 
+to be followed by the Depository for purposes of determining the order of receipt will be those established 
+from time to time by the Depository. The Registrar will maintain a list of those Depository participants 
+representing beneficial owners that have requested Class 177-H Principal Payments, together with the order 
+of receipt and the amounts of such requests. The Registrar will notify the Depository and the appropriate 
+Depository participants as to which requests should be honored on each Payment Date. Requests for Class 
+ 177-H Principal Payments will be honored by the Depository in accordance with the procedures, and 
+subject to the priorities and limitations, described below. The exact procedures to be followed by the 
+Registrar and the Depository for purposes of determining such priorities and limitations will be those 
+established from time to time by the Registrar or the Depository, as the case may be. The decisions of the 
+Registrar and the Depository concerning such matters will be final and binding on all affected persons. 
+
+  A beneficial owner may withdraw a request for a Class 177-H Principal Payment by notifying the 
+financial intermediary that maintains such owner's Class 177-H Multiclass PCs. The financial intermediary 
+must in turn forward the withdrawal of such request to the Registrar. 
+
+  In order for a request for a Class 177-H Principal Payment, or a withdrawal of such request, to be 
+honored with respect to a Payment Date, it must be received by the Depository or the Registrar, as the 
+case may be, by the related record date (the 14th day of the month preceding the month in which such 
+Payment Date occurs). Priority of payment of the Class 177-H Multiclass PCs will be given to beneficial 
+owners on whose behalf requests for Class 177-H Principal Payments have been duly received and not 
+withdrawn. Such requests will be honored by the Depository in the following order of priority: 
+
+  First, requests on behalf of Deceased Owners (as defined below) will be honored in the order of 
+  their receipt by the Depository until such requests have been honored, with respect to each Deceased 
+  Owner on whose behalf such a request has been made, in an initial amount up to $100,000 (the 
+  "Deceased Owner Priority Amount"); and 
+
+  S-5 
+  ..
+
+0 
+
+  Second, requests on behalf of Living Owners (as defined below) will be honored in the order of 
+  their receipt by the Depository until such requests have been honored, with respect to each Living 
+  Owner on whose behalf such a request has been made, in an initial amount up to $10,000 (the "Living 
+  Owner Priority Amount"). 
+
+  Thereafter, requests on behalf of Deceased Owners will be honored as provided in clause First up to a 
+  second amount equal to the Deceased Owner Priority Amount, and requests on behalf of Living Owners 
+  will be honored as provided in clause Second up to a second amount equal to the Living Owner Priority 
+  Amount. This sequence of priorities will be repeated until all Class 177-H Principal Payment requests 
+  have been honored. 
+
+  To the extent that the Class 177-H Principal Payment requests exceed the aggregate amount of principal 
+  available for payment on the Class 177-H Multiclass PCs on a Payment Date, such requests will be honored 
+  on succeeding Payment Dates, all in accordance with the applicable procedures of the Registrar. A request 
+  for a Class 177-H Principal Payment submitted on behalf of a Living Owner who thereafter becomes a 
+  Deceased Owner will become entitled to the priority of a newly submitted request on behalf of a Deceased 
+  Owner, provided that, as to any Payment Date, the Depository has received appropriate evidence of death 
+  and any required tax waivers on or before the related record date. Any request for a Class 177-H Principal 
+  Payment will be deemed to have been withdrawn upon notification to the Registrar of the transfer of 
+  beneficial ownership of the related Class 177-H Multiclass PCs. 
+
+  C.  Class 177-H Principal Payments by Random Lot. To the extent that an aggregate payment 
+  of principal on Class 177-H Multiclass PCs is to be made in  of the amount of Class 177-H Principal 
+  Payment requests, the Class 177-H Multiclass PCs to be paid principal (in integral multiples of $1,000) 
+  will be determined in accordance with the then applicable random lot procedures of the Depository and 
+  the established procedures of the Depository participants and financial intermediaries. Accordingly, a 
+  Depository participant or financial intermediary may determine to allot available Class 177-H Principal 
+  Payments to the accounts of some beneficial owners (which could include such Depository participant or 
+  financial intermediary) without allotting such payments to the accounts of other beneficial owners. 
+
+  D. Beneficial Owners. A "Deceased Owner" is a beneficial owner of a Class 177-H Multiclass PC 
+  whose executor or other authorized representative causes to be furnished to the Depository evidence of 
+  death satisfactory to the Registrar and any tax waivers requested by the Registrar. A "Living Owner" is 
+  any other beneficial owner of a Class 177-H Multiclass PC. A Class 177-H Multiclass PC beneficially 
+  owned by tenants by the entirety, joint tenants or tenants in common will be considered to be beneficially 
+  owned by a single owner. The death of a tenant by the entirety, joint tenant or tenant in common will be 
+  deemed the death of the beneficial owner, and the Class 177-H Multiclass PCs so beneficially owned will 
+  be eligible for priority in principal payment, subject to the limitations stated above. A Class 177-H 
+  Multiclass PC beneficially owned by a trust will be considered to be beneficially owned by each beneficiary 
+  of the trust to the extent of such beneficiary's beneficial interest therein, but in no event will a trust's 
+  beneficiaries collectively be deemed to be beneficial owners of a principal amount of Class 177-H Multiclass . 
+  PCs greater than the principal amount of Class 177-H Multiclass PCs of which such trust is the owner. 
+  The death of a beneficiary of a trust will be deemed to be the death of a beneficial owner of the Class 177-H 
+  Multiclass PCs beneficially owned by the trust to the extent of such beneficiary's beneficial interest in such 
+  trust. The death of an individual who was a tenant by the entirety, joint tenant or tenant in common in a 
+  tenancy which is the beneficiary of a trust will be deemed to be the death of the beneficiary of the trust. 
+  The death of a person who, during his or her lifetime, was entitled to substantially all of the beneficial 
+  interests of ownership of a Class 177-H Multiclass PC will be deemed the death of the beneficial owner of 
+  such Class 177-H Multiclass PC regardless of the registration of ownership, if such beneficial interest can 
+  be established to the satisfaction of the Registrar. Such beneficial interest will be deemed to exist in typical 
+  cases of street name or nominee ownership, ownership by a trustee, ownership under the Uniform Gifts to 
+  Minors Act and community property or other joint ownership arrangements between spouses. Beneficial 
+  interest will include the power to sell, transfer or otherwise dispose of a Class 177-H Multiclass PC and 
+  the right to receive the proceeds therefrom, as well as interest and principal payable with respect thereto. 
+
+  S-6
+
+Certain Principal Payment Considerations 
+  Because the amount of principal available to be paid on the Class 177-H Multiclass PCs on any 
+ Payment Date will be limited, there is no assurance that a beneficial owner's request for a Class 177-H 
+ Principal Payment will be honored, either in whole or in part, within any particular time after it is 
+ submitted. The likelihood that any particular beneficial owner's request will be honored within any 
+ particular time after submission will also be affected by the aggregate principal amount of the Class 177-H 
+ Multiclass PCs beneficially owned by persons having priority to right of payment, either by virtue of their 
+ status as Deceased Owners or because of earlier submission of their requests for Class 177-H Principal 
+ Payments. Conversely, the amount of principal available to be paid on the Class 177-H Multiclass PCs on 
+ any Payment Date may exceed the amount necessary to satisfy such requests, in which case non-requesting 
+ beneficial owners may receive Class 177-H Principal Payments in accordance with the random lot procedures 
+ described herein. 
+  During periods in which interest rates generally are higher than the Multiclass PC Coupon of the Class 
+ 177-H Multiclass PCs, a greater number of beneficial owners may be expected to request Class 177-H 
+ Principal Payments. During such periods there may, however, be a concurrent reduction in the rate of 
+ prepayments on the Mortgages, thus reducing the funds available for Class 177-H Principal Payments. 
+ Conversely, Class 177-H Principal Payments may occur more rapidly when prevailing interest rates decline 
+ relative to the rates of interest on the Mortgages. Under such conditions, beneficial owners may be less 
+ likely to request Class 177-H Principal Payments while mortgagors may be more likely to prepay the 
+ Mortgages. Beneficial owners whose Class 177-H Multiclass PCs are selected for payment under such 
+ conditions may not be able to reinvest the proceeds of such payments at effective interest rates equal to 
+ the Multiclass PC Coupon of the Class 177-H Multiclass PCs. 
+  Because the rate of principal payments on the Class 177-H Multiclass PCs (in the aggregate) is 
+ dependent upon the rate of principal payments (including prepayments) on the Mortgages, no assurance 
+ can be given as to the Payment Date on which the Class 177-H Multiclass PCs will begin to receive principal 
+ payments, as to the rate at which such payments will continue thereafter or as to the date on which all of 
+ the Class 177-H Multiclass PCs will be paid in full. Because many of the other  of Multiclass PCs 
+ will be Targeted Amortization PCs, the rate of principal payments on the Class 177-H Multiclass PCs (in 
+ the aggregate) will be especially sensitive to the rate of principal payments on the Mortgages and, thus, the 
+ Class 177-H Multiclass PCs (in the aggregate) may receive payments of principal at irregular intervals. It 
+is possible, under extremely unlikely Mortgage prepayment scenarios, that the Class 177-H Multiclass PCs 
+ could receive principal payments as early as August 15, 1990. It is also possible that such Class could 
+ remain outstanding until its Final Payment Date (or shortly prior thereto). See "Payments of Principal" 
+ and "Final Payment Dates and Weighted Average Lives" herein. 
+  Table 1 below shows the amounts that would be available for payments of principal on the Class 177-H 
+ Multiclass PCs during the twelve-month periods indicated at various constant percentages of PSA (as 
+ defined under "Prepayment and Yield Considerations and Risks" herein), based on the allocations of 
+principal described under "Payments of Principal" herein. The amounts shown have been calculated 
+ assuming that (i) the Mortgages have original terms to maturity of 360 months and remaining terms to 
+ maturity of 354 months and bear interest at a rate of 9.75% per annum, (ii) no optional redemption of the 
+ Multiclass PCs is made and (iii) principal payments on the Class 177-H Multiclass PCs are not rounded to 
+integral multiples of $1,000 and are made on the 15th day of each month in which such payments are 
+required to be made. Because beneficial owners of the Class 177-H Multiclass PCs will receive principal 
+payments in integral multiples of $1,000 subject to the payment priorities and allocations described above, 
+ there is no assurance that any beneficial owner will receive a Class 177-H Principal Payment on any particular 
+date. 
+
+  S-7
+
+Table 1 
+
+  177-H Multiclass PCs 
+  Payments of Principal on the Class 
+  Amounts Available for 
+  (Amounts in thousands) 
+  PSA Prepayment Assumption 
+  150%  300%  450% 
+  0%  75% 
+  Twelve Consecutive Months Through 
+  $  0  $  0  $  0 
+  $  0  $  0  40,000 
+July 15, 1991  0  0  0  29,150 
+ July 15, 1992  0  0  0  10,850  0 
+ July 15, 1993  0  0  0  0  0 
+  0  0 
+ July 15, 1994  0  0  0 
+  0  0 
+ July 15, 1995  0  0  0 
+  0  0 
+ July 15, 1996  0  0  75 
+  0  0 
+ July 15, 1997  0  0  241 
+ July 15, 1998  0  0  219  0  0 
+ July 15, 1999  0  0  200  0  0 
+ July 15, 2000  0  0  182  0  0 
+  0  0 
+ July 15, 2001  0  0  165 
+ July 15, 2002  0  0  151  0  0 
+ July 15, 2003  0  0  137  0  0 
+ July 15, 2004  0  0  125  0  0 
+ July 15, 2005  0  0  114  0  0 
+  0  0 
+ July 15, 2006  0  0  104 
+ July 15, 2007  0  0  94  0  0 
+ July 15. 2008  0  0  86  0  0 
+ July 15. 2009  0  0  78  0  0 
+ July 15, 2010  0  0  3,580  0  0 
+  July 15, 2011  0  0  5,594  0  0 
+  July 15, 2012  0  0  5,098  0  0 
+  July 15, 2013  0  0  4,646  0  0 
+  July 15, 2014  0  0  4,235  0  0 
+  July 15, 2015  0  2,785  3,861  0  0 
+  July 15, 2016  0  10,632  3,520  0  0 
+  July 15, 2017  0  10,622  3,211  0  0 
+  July 15, 2018  2,929  0  0 
+  20,451  10,638  0  0 
+  July 15, 2019  19,549  5,322  1,356 
+  July 15, 2020  0  0  0  0  0 
+  July 15, 2021  $40,000  $40,000  $40,000 
+  $40,000  $40,000 
+  Total* 
+
+  to rounding. 
+  of the respective columns due 
+  * Totals may not equal the sums 
+  Multiclass PCs shown in Table 4 under "Final Payment 
+  lives of the Class 177-H  result of the payment 
+  The weighted average 
+  such Class taken as a whole; as a 
+  Average Lives" herein apply to  177-H Multiclass PCs 
+  Dates and Weighted  Class 
+  described above, the weighted average lives of the  average life of the 
+  priorities and allocations  the weighted 
+  investors may vary significantly from  guaranteed by 
+  beneficially owned by individual  are 
+  interest on the Multiclass PCs 
+  payments of principal and  principal payment - 
+  Class as a whole. Although  particular 
+  no assurance as to any 
+  herein, Freddie Mac can give  PCs or as to the date or 
+  Freddie Mac as described  Multiclass 
+  weighted average life for the Class 177-H  Investors in 
+  scenario, as to any particular  Payments. 
+  receive Class 177-H Principal 
+  particular beneficial owner will  of Multiclass 
+  dates on which any  the other 
+  PCs should understand, as should investors in  payments on such 
+  the Class 177-H Multiclass  principal 
+  associated with the rate of 
+  all risks and benefits  rate from time to time. 
+  PCs, that they are assuming  such 
+  is rapid or slow, and with variations in  "Prepayment 
+  Multiclass PCs, whether such rate  under 
+  consider the fact, described 
+  Multiclass PCs should also  Multiclass PCs will 
+  Investors in the Class 177-H  the 
+  effective yields to Holders of 
+  Risks" herein, that the  purchase prices. 
+  and Yield Considerations and  Coupons and 
+  respective Multiclass PC 
+  otherwise produced by their 
+  be lower than the yields  Redemption" 
+  as set forth in "Optional 
+  may be subject to redemption 
+  The Class 177-H Multiclass PCs 
+  herein. 
+
+  S-8
+
+Suitability of Investment 
+  The Class 177-H Multiclass PCs may not be a suitable investment for every investor. Like the other 
+  of Multiclass PCs, a Class 177-H Multiclass PC is not an appropriate investment for any investor 
+ who requires a single lump sum payment of principal on a predetermined date or an otherwise predictable 
+ stream of principal payments. There is no assurance that any investor in a Class 177-H Multiclass PC will 
+ receive a full or partial principal payment on any particular Payment Date. In addition, although Prudential- 
+ Bache Securities Inc. intends to make a secondary market in the Class 177-H Multiclass PCs, it has no 
+ obligation to do so. There is no assurance that such a secondary market will develop, that any such market 
+ will continue or that the price at which an investor may be able to sell a Class 177-H Multiclass PC will be 
+ as high as the initial purchase price of such Multiclass PC. 
+
+ The PCs and Giant PCs 
+  The PCs that may be included in the Multiclass PC Pool represent undivided interests in discrete pools 
+ of specified Mortgages. The Giant PCs that may be included in the Multiclass PC Pool represent beneficial 
+ ownership interests in discrete pools consisting of specified PCs and/or Giant PCs. 
+  The PCs and/or Giant PCs to be included in the Multiclass PC Pool will have interest rates of 9.00% 
+per annum. The PCs underlying any Giant PCs included in the Multiclass PC Pool will also have interest 
+rates of 9.00% per annum. The PCs (including PCs underlying any Giant PCs) which are included in the 
+ Multiclass PC Pool will have been formed either under Freddie Mac's Cash Program or under its Guarantor 
+Program.  See "Description of Mortgage Participation Certificates" in the PC Offering Circular for a 
+description of Freddie Mac's Cash and Guarantor Programs. The specific PCs and/or Giant PCs to be 
+ included in the Multiclass PC Pool, their particular characteristics and the relative percentages in the 
+Multiclass PC Pool of PCs formed under the Cash and Guarantor Programs and of Giant PCs will not be 
+determined until the time of formation of the Multiclass PC Pool. Such PCs and/or Giant PCs will have 
+been acquired by Prudential-Bache Securities Inc. in privately negotiated transactions before the formation 
+of the Multiclass PC Pool. The weighted average interest rate and the weighted average remaining term to 
+maturity of the Mortgages underlying the PCs and/or Giant PCs included in the Multiclass PC Pool, in 
+each case as of June 1, 1990, and in each case determined on the basis of information available at the time 
+of formation of the REMIC Pools, are expected to be approximately 9.75% per annum and approximately 
+ 291/2 years, respectively. The actual interest rates and remaining terms to maturity of many of the Mortgages 
+ will differ (and may differ significantly) from such weighted averages. 
+  The general characteristics of PCs and Giant PCs are described in the PC Offering Circular and the 
+ Giant PC Offering Circular, respectively. The particular characteristics of certain PC pools and of all Giant 
+ PC pools are described in PC Offering Circular Supplements and Giant PC Offering Circular Supplements, 
+respectively. Up to 5% of the Multiclass PC Pool by principal amount may consist of PCs and/or Giant 
+ PCs whose underlying Mortgages have been identified as including Relocation Mortgages (as defined in the 
+PC Offering Circular) and/or Mortgages subject to an agreement requiring the borrower to make payments 
+on a biweekly basis. A Supplemental Statement setting forth additional information relating to the PCs 
+and/or Giant PCs to be included in the Multiclass PC Pool is expected to be made available shortly after 
+formation of the Multiclass PC Pool.  Such Supplemental Statement and any PC Offering Circular 
+Supplements or Giant PC Offering Circular Supplements relating to the PCs and/or Giant PCs included in 
+the Multiclass PC Pool can be obtained by writing or calling the Investor Inquiry Department at Freddie 
+Mac at the address or telephone numbers set forth on page S-2. 
+
+Payments Generally; Multiclass PC Pool Factors 
+  Freddie Mac will pass through payments of principal and interest on the Multiclass PCs to Holders 
+on the 15th day of each month or, if such day is not a Business Day (as defined in the Multiclass PC 
+Agreement), on the next succeeding Business Day (a "Payment Date"), commencing August 15, 1990. All 
+payments of principal and interest received on the PCs and/or Giant PCs on any Payment Date will be 
+passed through on the same Payment Date to the Holders of the Multiclass PCs, except for slight differences 
+ resulting from the manner in which Class 177-H Principal Payments are rounded. Amounts received as 
+
+  S-9
+
+interest payments on the PCs and/or Giant PCs on any Payment Date will be passed through as interest 
+on the Multiclass PCs entitled thereto. Amounts received as principal payments on the PCs and/or Giant 
+PCs on any Payment Date will be passed through as principal on the Multiclass PCs entitled thereto. 
+  On or about the first day of each month, commencing in July 1990, Freddie Mac will publish or 
+otherwise make available the Multiclass PC Pool Factor for each Class of Multiclass PCs. The Multiclass 
+PC Pool Factor is a seven-digit decimal calculated by Freddie Mac which, when multiplied by the original 
+principal amount of a Class of Multiclass PCs, will equal the remaining principal amount thereof, after 
+giving effect to the payment of principal to be made on the Payment Date in the following month. For 
+purposes of determining the Multiclass PC Pool Factor for the Class 177-H Multiclass PCs, any rounding 
+of the amount of principal to be paid thereon will be disregarded. The June 1, 1990 Multiclass PC Pool 
+Factor for each Class of Multiclass PCs is 1.0000000. See "Description of Multiclass PCs-Multiclass PC 
+Pool Factors" in the Multiclass PC Offering Circular. 
+Method of Payment; Record Date 
+  Payments on the Regular Class PCs (other than the Class 177-H Multiclass PCs) will be credited 
+monthly on each Payment Date by a Federal Reserve Bank to the accounts of Holders thereof. Payments 
+on the Class 177-H Multiclass PCs will be made as set forth under "The Retail Class PCs-Method of 
+Payment" herein. Payments on the Class 177-R Multiclass PCs will be made by check mailed by the 
+Registrar to the addresses of the respective Holders thereof, as they appear on the register maintained by 
+the Registrar, not later than the applicable Payment Date; provided, however, that the final payment on a 
+Class 177-R Multiclass PC will be made only upon the surrender thereof at the office of the Registrar. A 
+Holder that is not the beneficial owner of a Multiclass PC, and each other financial intermediary in the 
+chain to the beneficial owner, will have the responsibility of remitting payments for the accounts of their 
+customers. 
+  On each Payment Date, payments on the Multiclass PCs (including payment of the redemption price, 
+in the event of any optional redemption as described in "Optional Redemption" below) will be made to 
+Holders of record at the close of business on the 14th day of the preceding month. On each Payment Date, 
+the Depository will remit payments on the Class 177-H Multiclass PCs to those Depository participants 
+that held such Multiclass PCs of record at the close of business on the 14th day of the preceding month. 
+Payments of Interest 
+  The Regular Class PCs (other than the Class 177-I Multiclass PCs) will bear interest at the respective 
+Multiclass PC Coupons specified on the cover page hereof. The Class 177-I Multiclass PCs will be Principal 
+Only PCs and will not bear interest. Interest in respect of the Class 177-R Multiclass PCs will be passed 
+through on each Payment Date in an amount equal to the amount received as interest payments on the 
+PCs and/or Giant PCs in the Multiclass PC Pool on such Payment Date, less the aggregate amount of 
+interest payable on the Regular Class PCs on such Payment Date. Interest in respect of the Class 177-R 
+Multiclass PCs will be paid at a rate equal to or slightly above 9.00% per annum. 
+  Interest, if any, on each Class of the Multiclass PCs is payable monthly on each Payment Date 
+commencing August 15, 1990. Interest will be calculated on the basis of a 360-day year consisting of twelve 
+30-day months. Interest payable on a Class of Multiclass PCs on a Payment Date will accrue during the 
+applicable Interest Accrual Period on the outstanding principal amount thereof as determined on the basis 
+of the applicable Multiclass PC Pool Factor published on or about the first day of the second month 
+preceding the month of such Payment Date. For example, the interest to be paid on September 15, 1990 
+on the Multiclass PCs will be equal to interest at the applicable Multiclass PC Coupons, accrued from July 
+15, 1990 to August 15, 1990 on the principal amounts thereof determined by reference to the applicable 
+July 1, 1990 Multiclass PC Pool Factors. 
+Payments of Principal 
+  On each Payment Date, Freddie Mac will be obligated to make principal payments in the manner 
+described below to the Holders of the Multiclass PCs as to which principal is then due. Subject to the 
+allocation procedures described under "The Retail Class PCs-Class 177-H Principal Payments" herein, 
+the Holders of the Multiclass PCs of any Class entitled to receive principal payments on any Payment Date 
+will receive such payments on a pro rata basis among the Multiclass PCs of such Class. 
+
+  S-10
+
+0 
+
+5 
+  The Class 177-B, Class 177-C, Class 177-D, Class 177-E, Class 177-F and Class 177-G Multiclass PCs 
+  will be Targeted Amortization PCs. 
+  The total amount of principal payments required to be made on the Multiclass PCs on a Payment 
+  Date will equal the amount of principal payments received on such Payment Date on the PCs and/or Giant 
+  PCs in the Multiclass PC Pool (the "Mortgage Security Principal Payment Amount"). For any Payment 
+  Date, the amount of principal to be paid on any Class of the Multiclass PCs entitled thereto can be 
+  calculated by multiplying the original principal amount of such Class by the difference between the 
+  Multiclass PC Pool Factors for such Class published in the two preceding months. For example, the amount 
+  of principal to be paid on each Class of Multiclass PCs entitled thereto on September 15, 1990 will reflect 
+  the difference between the applicable July 1, 1990 Multiclass PC Pool Factor and the applicable 
+  August 1, 1990 Multiclass PC Pool Factor. 
+  On each Payment Date, the Mortgage Security Principal Payment Amount will be allocated as follows: 
+  First, to the payment of principal on the Class 177-A Multiclass PCs, until the principal amount 
+  thereof has been reduced to zero; 
+  Second, to the payment of principal on the  of Targeted Amortization PCs (allocated among 
+  such  as set forth below), in an aggregate amount up to the sum of the Cumulative Targeted 
+  Amounts (as defined below) for such  for such Payment Date (such sum will be zero prior to 
+  November 15, 1992); 
+  Third, to the concurrent payment of principal on the Class 177-H and Class 177-I Multiclass PCs, 
+  in proportion to their respective original principal amounts, until the principal amounts thereof have 
+  been reduced to zero; 
+  Fourth, to the payment of principal on the  of Targeted Amortization PCs (allocated among 
+  such  as set forth below), until the principal amount of each such Class has been reduced to 
+  zero; and 
+  Fifth, to the payment of principal on the Class 177-R Multiclass PCs, until the principal amount 
+  thereof has been reduced to zero. 
+  Payments on the Targeted Amortization PCs. Whenever any payment of principal is required to be 
+  made on the  of Targeted Amortization PCs pursuant to clause Second or Fourth above, the amount 
+  of such payment will be allocated on each applicable Payment Date as follows: 
+  (i) to the Class 177-B, Class 177-C, Class 177-D and Class 177-E Multiclass PCs in the alphabetical 
+  order of their Class designations (so that no principal payment will be made on any such Class until 
+  the principal amount of each such Class having a prior alphabetical designation has been reduced to 
+  zero), until the principal amount of each such Class has been reduced to zero; and then 
+  (ii) to the concurrent payment of principal on the Class 177-F and Class 177-G Multiclass PCs, 
+  allocated in the proportions of 60% and 40%, respectively, until the principal amounts thereof have 
+  been reduced to zero. 
+  Payments on the Retail Class PCs. Whenever any payment of principal is required to be made on the 
+  Class 177-H Multiclass PCs pursuant to the foregoing allocations, the aggregate amount of such payment 
+  will be determined as if Class 177-H Principal Payments were not rounded to an integral multiple of $1,000. 
+  Such aggregate amount first will be applied to repay any funds withdrawn from the Retail Class Cash 
+  Deposit on the prior Payment Date on which principal was paid on the Class 177-H Multiclass PCs, and 
+  then will be allocated among the beneficial owners of the Class 177-H Multiclass PCs after such amount 
+  has been adjusted to an integral multiple of $1,000 as described under "The Retail Class PCs-Class 177-H 
+  Principal Payments" herein. 
+  Cumulative Targeted Amount. The Cumulative Targeted Amount for any Class of Targeted Amortiza- 
+  tion PCs for any Payment Date will equal (i) the amount set forth in Table 2 for such Class for such 
+  Payment Date (each, a "Targeted Amount") plus (ii) the amount, if any, by which the sum of the Targeted 
+  Amounts for such Class for all prior Payment Dates  the aggregate of the principal payments made 
+  on such Class on such prior Payment Dates. 
+
+  S-11
+
+Table 2 
+
+  Targeted Amounts for the Targeted Amortization PCs 
+Payment Date  Amounts  Payment Date  Amounts 
+
+  Class 177-C, 
+  Class 177-B:  continued: 
+October 15, 1992 and  April 15, 1997  $ 893,462.35 
+  before  $  0.00  May 15, 1997 and 
+November 15, 1992  1,001,445.51  thereafter  0.00 
+December 15, 1992  2,875,335.86 
+January 15, 1993  2,852,875.74  Class 177-D: 
+February 15, 1993  2,830,591.46  March 15, 1997 and 
+  before  0.00 
+March 15, 1993  2,808,481.64 
+  April 15, 1997  1,007,565.14 
+April 15, 1993  2,786,544.92 
+  May 15, 1997  1,875,904.12 
+May 15, 1993  2,764,779.94 
+  June 15, 1997  1,861,268.01 
+June 15, 1993  2,743,185.35 
+  July 15, 1997  1,846,746.48 
+July 15, 1993  2,721,759.83 
+  August 15, 1997  1,832,338.64 
+August 15, 1993  2,700,502.05 
+  September 15, 1997  1,818,043.61 
+September 15, 1993  2,679,410.69 
+  October 15, 1997.  1,803,860.50 
+October 15, 1993  2,658,484.46 
+  November 15, 1997  1,789,788.43 
+November 15, 1993  2,637,722.06  December 15, 1997  1,775,826.53 
+December 15, 1993  2,617,122.20 
+  January 15, 1998  1,761,973.94 
+January 15, 1994  2,596,683.63  February 15, 
+  1998  1,748,229.81 
+February 15, 1994  2,576,405.06  March 15, 1998  1,734,593.29 
+March 15, 1994  2,556,285.26  April 15, 1998  1,721,063.53 
+April 15, 1994  2,536,322.97  May 15, 1998  1,707,639.70 
+May 15, 1994  2,516,516.97  June 15, 1998  1,694,320.97 
+June 15, 1994  2,496,866.03  July 15, 1998  1,681,106.51 
+July 15, 1994  2,477,368.94  August 15, 1998  1,667,995.51 
+August 15, 1994  2,458,024.49  September 15, 1998  1,654,987.17 
+September 15, 1994  2,438,831.49  October 15, 1998  1,642,080.66 
+October 15, 1994.  2,419,788.75  November 15, 1998  1,629,275.21 
+November 15, 1994  2,400,895.10  December 15, 1998  915,392.24 
+December 15, 1994  2,382,149.36  January 15, 1999 and 
+January 15, 1995.  2,105,620.24  thereafter  0.00 
+February 15, 1995 and 
+  thereafter  0.00  Class 177-E: 
+  November 15, 1998 and 
+  Class 177-C:  before.  0.00 
+December 15, 1994 and  December 15, 1998  701,177.78 
+  before.  0.00  January 15, 1999  1,603,964.29 
+January 15, 1995  257,930.15  February 15, 1999  1,591,457.27 
+February 15, 1995  2,345,097.03  March 15, 1999  1,579,048.17 
+March 15, 1995  2,326,788.14  April 15, 1999  1,566,736.22 
+April 15, 1995  2,308,622.59  May 15, 1999  1,554,520.66 
+May 15, 1995  2,290,599.26  June 15, 1999  1,542,400.75 
+June 15, 1995  2,272,717.04  July 15, 1999  1,530,375.73 
+July 15, 1995  2,254,974.82  August 15, 1999  1,518,444.84 
+  September 15, 1999  1,506,607.38 
+August 15, 1995  2,237,371.50 
+  October 15, 1999  1,494,862.60 
+September 15, 1995  2,219,906.00 
+  November 15, 1999  1,483,209.78 
+October 15, 1995.  2,202,577.24 
+  December 15, 1999  1,471,648.18 
+November 15, 1995  2,185,384.15 
+  January 15, 2000.  1,460,177.11 
+December 15, 1995  2,168,325.67 
+  February 15, 2000  1,448,795.84 
+January 15, 1996  2,151,400.73 
+  March 15, 2000  1,437,503.70 
+February 15, 1996  2,134,608.31 
+  April 15, 2000  1,426,299.95 
+March 15, 1996  2,117,947.35 
+  May 15, 2000  1,415,183.93 
+  1996  2,101,416.84 
+April 15,  June 15, 2000  1,404,154.94 
+May 15, 1996  2,085,015.74  July 15, 2000.  1,393,212.30 
+June 15, 1996  2,068,743.05  August 15, 2000  1,382,355.34 
+July 15, 1996  2,052,597.76  September 15, 2000  1,371,583.38 
+August 15, 1996  2,036,578.88  October 15, 2000.  1,360,895.76 
+September 15, 1996  2,020,685.40  November 15, 2000  1,350,291.82 
+October 15, 1996  2,004,916.37  December 15, 2000  1,339,770.90 
+November 15, 1996  1.989,270.79  January 15, 2001  1,329,332.36 
+December 15, 1996  1,973,747.70  February 15, 2001  1,318,975.54 
+January 15, 1997  1,958,346.14  March 15, 2001  1,308,699.82 
+February 15, 1997  1,943,065.17  April 15, 2001  1,298,504.55 
+March 15, 1997  1,927,903.83  May 15, 2001  1,288,389.10 
+
+  S-12
+
+Payment Date  Amounts  Payment Date  Amounts 
+
+  Class 177-E,  Class 177-F,  Class 177-G. 
+  continued:  continued:  continued: 
+June 15, 2001  $1,278,352.85  January 15, 2006  $499,172.17  $332,781.44 
+July 15, 2001  1,268,395.18  February 15, 2006  495,294.71  330,196.47 
+August 15, 2001  1,258,515.49  March 15, 2006  491,447.62  327,631.74 
+September 15, 2001  1,248,713.13  April 15, 2006  487,630.64  325,087.10 
+October 15, 2001  1,238,987.53  May 15, 2006  483,843.56  322,562.38 
+November 15, 2001  1,229,338.08  June 15, 2006  480,086.14  320,057.42 
+December 15, 2001  1,219,764.17  July 15, 2006  476,358.13  317,572.09 
+January 15, 2002  1,210,265.24  August 15, 2006  472,659.32  315,106.21 
+February 15, 2002  1,200,840.67  September 15, 2006  468,989.47  312,659.64 
+March 15, 2002  1,191,489.89  October 15, 2006  465,348.35  310,232.23 
+  November 15, 2006  461,735.75  307,823.83 
+April 15, 2002  1,182,212.32 
+  December 15, 2006  458,151.43  305,434.29 
+May 15, 2002  1,173,007.41 
+  January 15, 2007  454,595.18  303,063.45 
+June 15, 2002  1,163,874.55 
+  February 15, 2007  451,066.78  300,711.18 
+July 15, 2002  1,154,813.21 
+  March 15, 2007  447,566.00  298,377.34 
+August 15, 2002  1,145,822.81 
+  April 15, 2007  444,092.65  296,061.76 
+September 15, 2002  1,136,902.81 
+  May 15, 2007  440,646.48  293,764.32 
+October 15, 2002  1,128,052.64 
+  June 15, 2007  437,227.31  291,484.87 
+November 15, 2002  1,119,271.78 
+  July 15, 2007  433,834.90  289,223.26 
+December 15, 2002  1,110,559.66  2007 
+  August 15,  430,469.06  286,979.37 
+January 15, 2003  1,101,915.76  September 15, 2007 
+  427,129.58  284,753.05 
+February 15, 2003  1,093,339.53  October 15, 2007  423,816.24  282,544.16 
+March 15, 2003  1,084,830.46  November 15, 2007  420,528.85  280,352.57 
+April 15, 2003  1,076,388.02  December 15, 2007  417,267.21  278,178.14 
+May 15, 2003  1,068,011.66  January 15, 2008  414,031.10  276,020.74 
+June 15, 2003  1,059,700.90  February 15, 2008  410,820.34  273,880.23 
+July 15, 2003.  1,051,455.22  March 15, 2008  407,634.71  271,756.48 
+August 15, 2003  1,043,274.09  April 15, 2008  404,474.03  269,649.36 
+September 15, 2003  1,035,157.02  May 15, 2008  401,338.11  267,558.74 
+October 15, 2003  1,027,103.50  June 15, 2008  398,226.74  265,484.49 
+November 15, 2003  1,019,113.05  July 15, 2008.  395,139.73  263,426.49 
+December 15, 2003  1,011,185.16  August 15, 2008  392,076.90  261,384.60 
+January 15, 2004.  1,003,319.35  September 15, 2008  389,038.06  259,358.70 
+February 15, 2004  995,515.12  October 15, 2008  386,023.00  257,348.67 
+March 15, 2004  987,771.99  November 15, 2008  383,031.56  255,354.37 
+April 15, 2004  980,089.50  December 15, 2008  380,063.54  253,375.69 
+May 15, 2004  524,070.26  January 15, 2009.  377,118.77  251,412.51 
+June 15, 2004 and  February 15, 2009  374,197.06  249,464.70 
+ thereafter  0.00  March 15, 2009  371,298.22  247,532.14 
+  April 15, 2009  368,422.09  245,614.72 
+  Class 177-F:  Class 177-G:  May 15, 2009  365,568.47  243,712.32 
+April 15, 2004 and  June 15, 2009  362,737.21  241,824.80 
+  before.  $  0.00  $  0.00  July 15, 2009  359,928.11  239,952.08 
+May 15, 2004  269,038.14  179,358.76  August 15, 2009  357,141.01  238,094.01 
+June 15, 2004  578,942.70  385,961.80  September 15, 2009  354,375.74  236,250.50 
+July 15, 2004.  574,440.64  382,960.42  October 15, 2009  351,632.13  234,421.42 
+  November 15, 2009  348,910.00  232,606.66 
+August 15, 2004  569,973.82  379,982.55 
+  December 15, 2009  346,209.19  230,806.12 
+September 15, 2004  565,541.98  377,027.99 
+October 15, 2004  January 15, 2010  343,529.53  229,019.68 
+  561,144.84  374,096.56 
+  February 15, 2010  340,870.85  227,247.23 
+November 15, 2004  556,782.13  371,188.09 
+  March 15, 2010  338,232.98  225,488.66 
+December 15, 2004  552,453.58  368,302.39 
+  April 15, 2010  335,615.79  223,743.86 
+January 15, 2005  548,158.93  365,439.29 
+  May 15, 2010  333,019.09  222,012.72 
+February 15, 2005  543,897.91  362,598.60 
+  June 15, 2010  330,442.72  220,295.14 
+March 15, 2005  539,670.23  359,780.16 
+  July 15, 2010  327,886.52  218,591.01 
+April 15, 2005  535,475.68  356,983.78  August 15, 2010  325,350.35  216,900.23 
+May 15, 2005  531,313.96  354,209.30  September 15, 2010  322,834.03  215,222.69 
+June 15, 2005  527,184.83  351,456.55  October 15, 2010  320,337.43  213,558.28 
+July 15, 2005  523,088.03  348,725.35  November 15, 2010  317,860.36  211,906.91 
+August 15, 2005  519,023.31  346,015.54  December 15, 2010.  292,217.42  194,811.72 
+September 15, 2005  514,990.42  343,326.94  January 15, 2011 and 
+October 15, 2005  510,989.11  340,659.40  thereafter  0.00  0.00 
+November 15, 2005  507,019.12  338,012.74 
+December 15, 2005  503,080.22  335,386.81 
+
+  S-13
+
+An amount equal to the Targeted Amount for any Class of Targeted Amortiza : PCs would be 
+available on each Payment Date for the payment of principal on such Class, assuming : (i) the Mortgages 
+have original terms to maturity of 360 months and remaining terms to maturity of  . months and bear 
+interest at a rate of 9.75% per annum, (ii) no optional redemption of the Multiclass Pi's is made and (iii) 
+principal prepayments on the Mortgages occur at a constant rate of 150% PSA until the principal amount 
+of such Class  reduced to zero. 
+
+  When the Multiclass PC Pool is formed, the Mortgages will have characteristics different from those 
+assumed above. Consequently, it is possible that, even if the rate of principal prepayments were to remain 
+constant at 150% PSA at all times, the amount available for the payment of principal on any Class of 
+Targeted Amortization PCs on any Payment Date could be more or less than the Targeted Amount for 
+such Class for such Payment Date. 
+
+  The timing of payments of principal on the Class 177-B, Class 177-C, Class 177-D, Class 177-E, Class 
+177-F and Class 177-G Multiclass PCs is expected to be more stable than would be the case if such  
+of Multiclass PCs were not Targeted Amortization PCs. However, no assurance can be given as to the rate 
+of principal payments on the Mortgages and, therefore, as to the stability of the timing of principal payments 
+on the Targeted Amortization PCs. 
+
+  In general, the weighted average lives of the Targeted Amortization PCs may be extended (and may 
+be extended significantly) at constant prepayment rates below approximately 150% PSA. The weighted 
+average life of the Class 177-B Multiclass PCs may be reduced (and may be reduced significantly) at 
+constant prepayment rates above approximately 215% PSA, and the weighted average lives of the Class 
+177-C and Class 177-D Multiclass PCs may be reduced (and may be reduced significantly) at constant 
+prepayment rates above approximately 200% PSA. The weighted average lives of the Class 177-E, Class 
+177-F and Class 177-G Multiclass PCs may be reduced (and may be reduced significantly) at constant 
+prepayment rates above approximately 150% PSA. However, the weighted average lives of the Class 177-E, 
+Class 177-F and Class 177-G Multiclass PCs may be extended, and, in the case of the Class 177-F and 
+Class 177-G Multiclass PCs, may be extended significantly, at certain constant prepayment rates above 
+approximately 150% PSA. In the case of the Class 177-E Multiclass PCs, the weighted average life of such 
+Multiclass PCs may be extended slightly at certain constant prepayment rates between approximately 150% 
+PSA and approximately 200% PSA. In the case of the Class 177-F and Class 177-G Multiclass PCs, the 
+weighted average lives of such Multiclass PCs would be 16.9 years at a constant prepayment rate or 150% 
+PSA, would be extended to a maximum of 19.5 years at a constant rate of 200% PSA and would decline 
+below 16.9 years at constant rates above 247% PSA. The weighted average life information in this paragraph 
+is based on assumptions (i) and (ii) in the first paragraph on this page. Any difference between the 
+characteristics of the actual Mortgages and those assumed may have an effect upon the actual weighted 
+average lives of such  of Multiclass PCs. 
+
+  Whether the  of Targeted Amortization PCs receive principal payments equal to their respective 
+Targeted Amounts on any Payment Date will depend in part upon whether the Class 177-A, Class 177-H 
+and Class 177-I Multiclass PCs remain outstanding. Under certain prepayment scenarios that include one 
+or more periods of prepayments at rates slower than approximately 150% PSA, the Mortgage Security 
+Principal Payment Amount may not be sufficient to reduce the Class 177-A Multiclass PCs to zero prior 
+to November 15, 1992, the first Payment Date on which any Targeted Amount  zero. In such event, 
+payments on the Targeted Amortization PCs will be delayed until the principal amount of the Class 177-A 
+Multiclass PCs is reduced to zero. Under certain prepayment scenarios that include one or more periods 
+of prepayments at rates faster than approximately 150% PSA, the principal amounts of the Class 177-H 
+and Class 177-I Multiclass PCs may be reduced to zero before the principal amounts of the  of 
+Targeted Amortization PCs are so reduced. In such case, all of the Mortgage Security Principal Payment 
+Amount will be applied first to the Targeted Amortization PCs as described above. Thus, when the principal 
+amounts of the Class 177-H and Class 177-I Multiclass PCs are reduced to zero, the rate of principal 
+payments on the Targeted Amortization PCs will become more sensitive to prepayment rates on the 
+Mortgages. 
+
+  S-14
+
+Because principal payments will be made monthly, the ability to pay the Targeted Amounts on any 
+ Payment Date will not be enhanced by the averaging of high and low principal prepayments in different 
+ months, as could be the case if principal payments on the Multiclass PCs were made less frequently than 
+monthly. 
+  For the reasons discussed above, there can be no assurance that the amount of principal available for 
+payment on any Class of Targeted Amortization PCs on any Payment Date will equal its Targeted Amount 
+ for such Payment Date. 
+ Guarantees 
+  Freddie Mac guarantees to each Holder of a Regular Class PC the timely payment of interest at the 
+ applicable Multiclass PC Coupon on such Holder's Regular Class PC, except in the case of the Class 177-I 
+ Multiclass PCs, which will be Principal Only PCs, and to each Holder of a Class 177-R Multiclass PC the 
+ timely payment of interest as provided herein. Freddie Mac also guarantees to each Holder the payment 
+of the principal amount of such Holder's Multiclass PC as payments are required to be made on the PCs 
+and/or Giant PCs in accordance with their respective terms, as described herein. See "Description of 
+Multiclass PCs-Guarantees" in the Multiclass PC Offering Circular. 
+  With respect to the PCs, Freddie Mac guarantees to each holder thereof the timely payment of interest 
+at the applicable PC interest rate on the holder's pro rata share of the aggregate unpaid principal balance 
+of the related Mortgages, as calculated by Freddie Mac under the "Pool Factor method" described in the 
+PC Offering Circular. Freddie Mac also guarantees to each such holder ultimate collection of all principal 
+of the related Mortgages, without offset or deduction, to the extent of such holder's pro rata share thereof. 
+With respect to certain PCs, in addition to Freddie Mac's other guarantees, Freddie Mac guarantees to 
+each such holder the timely payment of the monthly principal scheduled to be paid under the amortization 
+schedule applicable to each Mortgage, based on servicers' reports of scheduled principal due on the 
+Mortgages; few, if any, such PCs are expected to be included in the Multiclass PC Pool. See "Description 
+of Mortgage Participation Certificates-Guarantees" in the PC Offering Circular. 
+  With respect to the Giant PCs, Freddie Mac guarantees to each holder thereof the timely payment of 
+interest at the applicable Giant PC interest rate. Freddie Mac also guarantees to each holder of a Giant 
+PC the payment of the principal amount of such Giant PC as payments are made on the PCs and/or Giant 
+PCs underlying such Giant PC. See "Description of Freddie Mac Giants-Guarantees" in the Giant PC 
+Offering Circular. 
+
+The Class 177-R Multiclass PCs 
+  In addition to the amounts of interest and principal described above, the Holders of the Class 177-R 
+Multiclass PCs will be entitled to receive, upon surrender of their Class 177-R Multiclass PCs at the office 
+of the Registrar, the proceeds of the remaining assets of the Multiclass PC Pool, if any, after the principal 
+amounts of all  of Multiclass PCs have been reduced to zero. Such remaining assets are expected 
+to be minimal, unless the Multiclass PCs are redeemed at a time when the market value of the PCs and/or 
+Giant PCs in the Multiclass PC Pool, net of liquidation expenses, significantly  the redemption 
+price of the Multiclass PCs. Such remaining assets will include the Retail Class Cash Deposit and may 
+include small amounts of  interest resulting from the procedures by which principal payments on the 
+Class 177-H Multiclass PCs are rounded. See "Description of Multiclass PCs-Optional Redemption" in 
+the Multiclass PC Offering Circular and "The Retail Class PCs-Class 177-H Principal Payments" herein. 
+  The Class 177-R Multiclass PCs will be treated as the residual interest in a REMIC for federal income 
+tax purposes. Therefore, special tax considerations apply to an investment in the Class 177-R Multiclass 
+PCs. See "Certain Federal Income Tax Consequences-The Class 177-R Multiclass PCs" herein. The 
+Class 177-R Multiclass PCs will be subject to certain transfer restrictions. See "Certain Federal Income 
+Tax Consequences-Transfers of Residual Class PCs" in the Multiclass PC Offering Circular. 
+
+Optional Redemption 
+  The outstanding Multiclass PCs may be redeemed in whole, but not in part, at the option of Freddie 
+Mac, upon not less than 30 or more than 60 days' notice to the Holders of each outstanding Class of 
+
+  S-15 
+  ..
+
+Multiclass PCs, on any Payment Date on or after the date on which, after giving effect to principal payments 
+ to be made on the Multiclass PCs on such date, the aggregate outstanding principal amount of the Multiclass 
+ PCs is less than 1% of the aggregate original principal amount of the Multiclass PCs. The PCs and Giant 
+ PCs included in the Multiclass PC Pool are not subject to redemption by Freddie Mac. See "Description 
+ of Multiclass PCs-Optional Redemption" in the Multiclass PC Offering Circular. 
+
+ Prepayment and Yield Considerations and Risks 
+  The rate of principal payments on the PCs and/or Giant PCs, and therefore of payments on the 
+ Multiclass PCs, is related to the rate of payments of principal on the Mortgages, which may be in the form 
+ of scheduled amortization or partial or full prepayments (the term "prepayments" includes prepayments 
+ and liquidations resulting from default, casualty or condemnation and payments made pursuant to any 
+ guarantee of principal payment by Freddie Mac). In general, when the level of prevailing interest rates 
+ declines significantly below the interest rates on the Mortgages, the rate of prepayment on the Mortgages 
+ is likely to increase, although the prepayment rate is influenced by a number of other factors.  See 
+ "Description of Mortgage Participation Certificates-Weighted Average Life and Payment Behavior" in 
+ the PC Offering Circular. 
+  Acceleration of mortgage payments as a result of transfers of the mortgaged property is another factor 
+ affecting prepayment rates. The Mortgages generally provide by their terms that, in the event of the transfer 
+ or prospective transfer of the underlying mortgaged property, the full unpaid principal balance of the 
+ Mortgage is due and payable at the option of the holder. Freddie Mac, in most cases, requires servicers of 
+ the Mortgages to enforce "due-on-transfer" clauses where permitted by applicable law. See "Mortgage 
+ Purchase and Servicing Standards-Mortgage Servicing-Assumption and Due-on-Transfer Policies" in 
+ the PC Offering Circular. 
+  Prepayments on mortgages are commonly measured relative to a prepayment standard or model. The 
+model used in this Offering Circular Supplement, the Public Securities Association's standard prepayment 
+model ("PSA"), assumes that the Mortgages will prepay at an annual rate of 0.2% in the first month after 
+origination, that the prepayment rate increases at an annual rate of 0.2% per month up to the 30th month 
+after origination and that the prepayment rate is constant at 6% per annum thereafter (such assumption is 
+ referred to herein as "100% PSA"). Correspondingly, "0% PSA" assumes no prepayments; "75% PSA" 
+assumes prepayment rates equal to .75 times 100% PSA; "150% PSA" assumes prepayment rates equal to 
+ 1.50 times 100% PSA; and so forth. PSA does not purport to be a historical description of prepayment 
+ experience or a prediction of the anticipated rate of prepayment of any pool of mortgages, including the 
+ Mortgages. 
+  No representation is made as to the rate of principal payments on the Mortgages or as to the yield to 
+maturity of any Class of the Multiclass PCs. An investor seeking to maximize yield is urged to make an 
+investment decision with respect to any Class of the Multiclass PCs based on the anticipated yield to 
+maturity of such Multiclass PCs resulting from their price and such investor's own determination as to 
+anticipated Mortgage prepayment rates under a variety of scenarios. The extent to which the yield to 
+maturity of a Class of Multiclass PCs may vary from the anticipated yield will depend upon the degree to 
+ which such Class is purchased at a discount or a premium and the degree to which the timing of payments 
+ on such Class is sensitive to prepayments. An investor should consider the associated risks including, in 
+ the case of any Multiclass PCs purchased at a discount (especially the Class 177-I Multiclass PCs), the risk 
+ that a slower than anticipated rate of principal payments on the Mortgages could result in an actual yield 
+ to such investor that is lower than the anticipated yield and, in the case of any Multiclass PCs purchased 
+at a premium, the risk that a faster than anticipated rate of principal payments could result in an actual 
+yield to such investor that is lower than the anticipated yield. 
+  It is highly unlikely that the Mortgages will prepay at any constant rate until maturity or that all of the 
+ Mortgages will prepay at the same rate. Moreover, the timing of changes in the rate of prepayments may 
+affect the actual yield to maturity to an investor, even if the average rate of principal prepayments is 
+consistent with such investor's expectation.  In general, the earlier a prepayment of principal on the 
+ Mortgages, the greater the effect on an investor's yield to maturity. As a result, the effect on an investor's 
+
+  S-16
+
+yield to maturity of principal prepayments occurring at a rate higher (or lower) than the rate anticipated 
+ by the investor during the period immediately following the issuance of the Multiclass PCs is not likely to 
+ be offset by a subsequent like reduction (or increase) in the rate of principal prepayments. An investor 
+ must make an independent decision as to the appropriate prepayment scenarios to be used in deciding 
+ whether to purchase a Multiclass PC. 
+  An investor should consider the risk that rapid rates of prepayments on the Mortgages, and therefore 
+ of principal payments available to the Multiclass PC Pool, may coincide with periods of low prevailing 
+ interest rates. During such periods, the effective interest rates on securities in which an investor may be 
+ able to reinvest amounts received as principal payments on such investor's Multiclass PC may be lower 
+ than the applicable interest rate on such Multiclass PC. Conversely, slow rates of prepayments on the 
+ Mortgages, and therefore of principal payments available to the Multiclass PC Pool, may coincide with 
+ periods of high prevailing interest rates. During such periods, the amount of principal payments available 
+to an investor for reinvestment at such high prevailing interest rates may be relatively low. 
+  An investor should also consider the relationship between yields to maturity and weighted average 
+lives. For example, based on the assumptions used in preparing Table 3 below, the pre-tax yield to maturity 
+ (corporate bond equivalent) of the Class 177-I Multiclass PCs would be 102.9% at 300% PSA but their 
+weighted average life would be only 1.9 years; the pre-tax yield of such Multiclass PCs would be 5.7% at 
+ 50% PSA, while their weighted average life at that prepayment speed would be 28.4 years. 
+  Table 3 below indicates the pre-tax yield to maturity (corporate bond equivalent) of the Class 177-I 
+Multiclass PCs at various constant prepayment rates. The yield calculations shown do not take into account 
+variations that may occur in the interest rates at which investors may be able to reinvest funds received by 
+them as payments on the Class 177-I Multiclass PCs and consequently do not purport to reflect the return 
+on any investment in such Class when such reinvestment rates are considered. For purposes of these 
+calculations, it is assumed, among other things, that (i) the Mortgages prepay at the specified constant 
+percentages of PSA, (ii) the Mortgages have original terms to maturity of 360 months and remaining terms 
+to maturity of 354 months and bear interest at a rate of 9.75% per annum, (iii) no optional redemption of 
+the Multiclass PCs is made, (iv) the beneficial owners of the Class 177-I Multiclass PCs receive payments 
+in cash on the 15th day of each month in which payments are required to be made and (v) the purchase 
+price of the Class 177-I Multiclass PCs is 20.21875% of their original principal amount. 
+
+  Table 3 
+  Pre-Tax Yields of the Class 177-I Multiclass PCs at Various Prepayment Rates 
+  50% PSA  75% PSA  150% PSA  175% PSA  200% PSA  300% PSA 
+
+  5.7%  5.9%  7.0%  31.3%  60.5%  102.9% 
+
+  The yields set forth in Table 3 were calculated by determining the monthly discount rates that, when 
+applied to the assumed stream of cash flows to be paid on a Class 177-I Multiclass PC, would cause the 
+discounted present value of such assumed stream of cash flows to equal the assumed purchase price of such 
+Multiclass PC, and by converting such monthly rates to corporate bond equivalent rates. 
+  Notwithstanding the assumed prepayment rates reflected in Table 3, it is highly unlikely that the 
+Mortgages will prepay at any constant rate until maturity or that all of the Mortgages will prepay at the 
+same rate. Because the Mortgages will have characteristics different from those assumed in preparing Table 
+3, the pre-tax yields of the Class 177-I Multiclass PCs may differ from those shown, even if all of the 
+Mortgages prepay at the indicated constant percentages of PSA. 
+  The effective yields to Holders of the Multiclass PCs (other than the Class 177-I Multiclass PCs) will 
+be less than the yields otherwise produced by their respective Multiclass PC Coupons and purchase prices 
+because (i) on the first Payment Date one month's interest is payable thereon even though two months will 
+have elapsed from the date on which interest begins to accrue thereon, (ii) on each succeeding Payment 
+Date the interest payable thereon is the interest accrued during the second preceding Interest Accrual 
+
+  S-17
+
+Period, which ends one month prior to such Payment Date, and (iii) during each Interest Accruai Period 
+at the conclusion of which a principal payment is made on a Multiclass PC (other than a Class 177-H 
+Multiclass PC), interest accrues on a principal amount which is less than the principal amount of such 
+Multiclass PC actually outstanding during such Interest Accrual Period. For example, in the case of the 
+Class 177-A Multiclass PCs, with respect to the Interest Accrual Period from July 15, 1990 to August 15, 
+1990, interest will accrue, not on the actual principal amount of the Class 177-A Multiclass PCs outstanding 
+on July 15, 1990, but on the principal amount outstanding on August 15, 1990, after giving effect to the 
+principal payment made on such date. 
+
+Final Payment Dates and Weighted Average Lives 
+  The Final Payment Date for each Class of Multiclass PCs is calculated as follows: (a) by assuming, 
+among other things, that (i) in the case of the Class 177-E, Class 177-F and Class 177-G Multiclass PCs, 
+principal payments on the Mortgages are made at a rate such that the principal amounts of the Class 177-A, 
+Class 177-H and Class 177-I Multiclass PCs are reduced to zero on October 15, 1992, no Class of Targeted 
+Amortization PCs receives a payment of principal through such date and no subsequent principal 
+prepayments on the Mortgages are made; (ii) in the case of the other  of Multiclass PCs, no principal 
+prepayments on the Mortgages are made and (iii) each of the Mortgages has a remaining term to maturity 
+of 360 months and bears interest at a rate of 11.50% per annum; and (b) by adding twelve months to the 
+date on which, under such assumptions, the last payment would be made on such Class of Multiclass PCs. 
+  Because (i) certain of the Mortgages have terms to maturity that are shorter, and bear interest at rates 
+that are lower, than the term to maturity and rate assumed in calculating Final Payment Dates, (ii) the 
+prepayment scenarios assumed for purposes of such calculations are highly improbable and (iii) twelve 
+months have been added to the dates determined on the basis of the assumptions set forth in clause (a) of 
+the preceding paragraph, the actual final payment of any Class of Multiclass PCs is likely to occur earlier, 
+and could occur significantly earlier, than its Final Payment Date. 
+  The weighted average life of a security refers to the average amount of time that will elapse from the 
+date of its issuance until each dollar of principal of such security will be repaid to the investor. The 
+weighted average lives of the Multiclass PCs will be influenced by, among other factors, the rate at which 
+principal is paid on the Mortgages. Such rate will depend upon a variety of factors and no assurances can 
+be given as to any particular rate or as to the weighted average life of any Class of the Multiclass PCs. 
+Because beneficial owners of the Class 177-H Multiclass PCs will receive principal payments subject to the 
+payment priorities and allocations described under "The Retail Class PCs" herein, the weighted average 
+lives of the Class 177-H Multiclass PCs will vary among beneficial owners. 
+  The rate of principal payments on the Mortgages is expected to have a greater effect on the weighted 
+average lives of the Class 177-A and Class 177-I Multiclass PCs, and the Class 177-H Multiclass PCs (in 
+the aggregate), than on the weighted average lives of the Targeted Amortization PCs. Moreover, the effect 
+of principal payments on the weighted average lives of the Class 177-H Multiclass PCs (in the aggregate) 
+and the Class 177-I Multiclass PCs may be significantly greater than would be the case if the  of 
+Targeted Amortization PCs did not have higher principal payment priorities. The Class 177-H and Class 
+177-I Multiclass PCs will receive no payments of principal until the principal amount of the Class 177-A 
+Multiclass PCs has been reduced to zero and, on any Payment Date thereafter, will receive as principal 
+only the  if any, of the Mortgage Security Principal Payment Amount over the amounts required to 
+be paid on such Payment Date on the Targeted Amortization PCs. In particular, if a low rate of payments 
+causes the Mortgage Security Principal Payment Amount to be less than the sum of the Cumulative Targeted 
+Amounts on any such Payment Date, the Class 177-H and Class 177-I Multiclass PCs will receive no 
+payment of principal on such Payment Date. To the extent that a higher rate of payments causes the 
+Mortgage Security Principal Payment Amount to be in  of such sum, such  will be applied first 
+to the Class 177-H and Class 177-I Multiclass PCs and then to the Targeted Amortization PCs and the 
+Class 177-R Multiclass PCs, all as described under "Payments of Principal" herein. 
+
+  S-18
+
+[THIS PAGE INTENTIONALLY LEFT BLANK] 
+
+  S-19
+
+Class of Multiclass 
+  principal amount of each 
+  percentage of the original 
+  indicates the  percentages of PSA and 
+  Table 4 below 
+  dates shown at various constant 
+  after each of the  prepared 
+  be outstanding  PCs.  Table 4 has been 
+PCs that would  Multiclass 
+  average life of each Class of  terms to 
+  corresponding weighted  percentages of PSA, have original 
+the  constant 
+  the specified  rate of 
+  Mortgages prepay at  bear interest at a 
+assuming that the  354 months and 
+  remaining terms to maturity of  Class 
+  months and  of principal on the 
+ maturity of 360  that payments 
+  Table 4 reflects the assumptions  redemption of 
+  In addition,  that no optional 
+ 9.75% per annum.  $1,000 and 
+  rounded to integral multiples of  Mortgages 
+  PCs are not  characteristics of the actual 
+ 177-H Multiclass 
+  differences between the 
+  There will be  at the time of its 
+  PCs is made.  Multiclass PC Pool 
+ the Multiclass  the 
+  that will be included in  difference may 
+  and/or Giant PCs  Any such 
+ underlying the PCs  Table 4. 
+  Mortgages assumed in preparing  Multiclass 
+  characteristics of the  any Class of 
+ formation and the  principal amount of 
+  of original 
+  actual percentage 
+  effect upon the 
+ have a significant 
+
+  Table 4 
+
+  PCs Outstanding 
+  the Multiclass 
+  Principal Amounts of 
+  Percentages of Original 
+  1 
+  Class 177-D 
+  Class 177-C 
+  Class 177-B 
+  Class 177-A  Prepayment 
+  PSA Prepayment  PSA Assumption 
+  PSA Prepayment  Assumption 
+  PSA Prepayment  Assumption 
+  Assumption  $50% 
+  450%  0% 75% 150% 300% 
+  0% 75% 150% 300% 
+  75% 150% 300% 450% 
+  150% 300% 450% 0%  100 100 100 
+  Date  0% 75% 
+  100 100 100  100 100 
+  100 100 100  100 100  100 100 100 
+  100 100  100 100  100 100  100 100 
+  100 100 100  100  100 100 100  100 100 
+  June 27, 1990  19  100 100 100 100  100 
+  96 83  70 45  100 100  60  100 100 100 100 100  100 100  100 
+  July 15, 1991  0  100 100  100 100 
+  91 54  18  0  0  100 100 100 100  40  100 100  100  9 
+  July 15, 1992  0  100 100  66 32  100 
+  86 21  0  0  0  0  100 100 100  55  0  100 100  78  0 
+  July 15, 1993  0  100 91  21  100 
+  80  0  0  0  0  0  100 100  75  0  0  100 100  0  0 
+  July 15, 1994  0  100 64  0  100 
+  74  0  0  0  30  0  0  100 100 
+  0  0  100 100  81  0  0 
+  July 15, 1995  0  0  100 39  0  0 100 100 
+  67  0  0  0  0  0  100 100  0  0  21  0  0 
+  July 15, 1996  0 100  15 
+  60  0  0  0  0  0  0 100  89  0  0  0 100 100  0  0  0 
+  July 15, 1997  0  100  0 
+  52  0  0  0  0  0 100  61  0  0  0 100 100  0  0  0 
+  July 15, 1998  0  100  0  0  100 100 
+  42  0  0  0  0  0  0 
+  0  0  0  100 34  0  0  0 
+  July 15, 1999  0  100  0 
+  32  0  0  0  9  0  0  0  100 100 
+  0  0  0  100  73  0  0  0 
+  July 15, 2000  0  100  0 
+  21  0  0  0  0  0  100  0  0  0  0  100  0  0  0 
+  July 15, 2001  0  100  0  0  34 
+  9  0  0  0  0  0  100  0  0  0  0  100  0  0  0 
+  July 15, 2002.  96  0  0  0 
+  0  0  0  0  0  0  0  100  0  0  0  0  100  0  0  0 
+  July 15, 2003  0  84  0  0  0 
+  0  0  0  0  0  0  100  0  0  0  0  100  0  0  0 
+  July 15, 2004  70  0  0  0 
+  0  0  0  0  0  0  0  0  0  100 
+  0  0  0  100  0  0  0  0 
+  July 15, 2005  0  54  0  100 
+  0  0  0  0  0  0  100  0  0  0  0  0  0  0 
+  July 15, 2006  0  37  0  0  0 
+  0  0  0  0  0  0  0  0  100 
+  0  O  0  100  0  0  0  0 
+  July 15, 2007  18  0 
+  0  0  0  0  0  0  0  0  0 100 
+  0  0  0  97  0  0  0  0 
+  July 15, 2008  0  0 
+  0  0  0  0  0  0  0  70  0  0  0  0  100  0  0  0 
+  July 15, 2009  0  0  0  0 
+  0  0  0  0  0  0  0  39. 0  0  0  0  100  0  0  0 
+  July 15, 2010  0  0  0  0 
+  0  0  0  0  0  0  0  0  0  100 
+  0  0  0  6  0  0  0  0 
+  July 15, 2011  0  0  0  0 
+  0  0  0  0  0  0  0  50 
+  0  0  0  0  0  0  0  0  0 
+  July 15, 2012  0  0  0 
+  0  0  0  0  0  0  0 
+  0  0  0  0  0  0  0 
+  July 15, 2013  0  0  0  0  0  0 
+  0  0  0  0  0  0  0  0  0 
+  0  0  0  0  0  0  0  0 
+  July 15, 2014  0  0  0 
+  0  0  0  0  0  0  0  0  0 
+  0  0  0  0  0  0  0  0 
+  July 15, 2015  0  0  0 
+  0  0  0  0  0  0  0  0  0 
+  0  0  0  0  0  0  0  0 
+  July 15, 2016  0  0  0  0 
+  0  0  0  0  0  0  0  0  0  0  0  0  0  0 
+  July 15, 2017.  0  0  0  0  0 
+  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 
+  July 15, 2018  0  0  0  0  0 
+  0  0  0  0  0  0  0  0  0 
+  0  0  0  0  0  0  0  0 
+  July 15, 2019  0  0  0 
+  0  0  0  0  0  0  0  0  0  0  0 
+  July 15, 2020  0  0  0  0 
+  0  0  0  0 
+  July 15, 2021 
+  7.6 5.4 3.8 
+  4.2 3.0 23.1 12.7 
+  2.2 20.7 9.5 5.7 
+  Weighted Average  16.2 5.7 3.5  2.9 
+  7.7 2.2 1.5  1.0 0.8 
+  Life (Years)t  of such Multiclass 
+  of the principal amount 
+  the reduction if any,  dividing the wm by 
+  by (a) multiplying  results and (c) 
+  Multiclass PC is determined  Date, (b) summing the 
+  average life of a  such Payment 
+  t The weighted  issuance to 
+  years from the date of 
+  Date by the number of  clause (a). 
+  PC on each Payment  referred to in 
+  of the reductions in principal amount 
+  the aggregate amount 
+
+  S-20
+
+A 
+  any such Class, especially in the 
+  upon the actual weighted average life of 
+  PCs outstanding at any time and 
+  For example, the actual distribution 
+  177-H and Class 177-I Multiclass PCs. 
+  case of the Class 177-A, Class 
+  Mortgages may have a significant effect on the 
+  maturity and interest rates of the 
+  of the remaining terms to 
+  weighted average lives of the  of 
+  amounts outstanding and on the 
+  percentages of original principal 
+  Mortgages and the diverse 
+  remaining terms to maturity of the 
+  Multiclass PCs.  Because of the diverse 
+  slower or faster than indicated 
+  distributions on the Multiclass PCs may be 
+  interest rates thereof, principal 
+  average remaining term to maturity of the 
+  speeds shown, even if the weighted 
+  at the various prepayment 
+  per annum. Similarly, the final 
+  weighted average interest rate is 9.75% 
+  Mortgages is 354 months and their 
+  than indicated by Table 4, but 
+  Multiclass PCs may be made earlier or later 
+  payment on each Class of the 
+  Payment Date for such Class. 
+  in no event later than the Final 
+
+  Class 177-F and  Class 177-Htt and 
+  Class 177-1  Class 177-R 
+  Class 177-E  Class 177-G 
+  PSA Prepayment  PSA Prepayment 
+  PSA Prepayment  PSA Prepayment  Assumption 
+  Assumption  Assumption  Assumption 
+  75% 150% 300% 450% 
+  75% 150% 300% 450%  0% 75% 150% 300% 450%  0% 
+  Date  0% 75%  3.00% 450%  0% 
+  100 100 100 
+  100 100  100 100 100 100  100  100 100 
+  100 100 100 100 100  100 100 100  100  100 100 
+  June 27, 1990  100 100 
+  1991  100 100 100  100 100 100 100 100  100 100 100 100 100 
+  July 15,  100 100  100 100 
+  100  100 100 100  27  0  100 100 100 
+  100 100 100 100 100  100 100 100 100  100 100 
+  July 15, 1992  100 100 
+  100 100 100  100 100 100  0  0  100 
+  100 100 100 100 100  .100 100  100 100 100 
+  July 15, 1993  0  100 
+  100 100 100 100 100  100 100 100 100 100  100 100 100  0  100  100 100 
+  July 15, 1994  0  100 100 
+  100 100 100  100 100 100  0  100 
+  100 100 100 100  56  100 100  100 100 
+  July 15, 1995  0  0  100 100 100 
+  100 100 100  95  21  100 100 100 100 100  100 100 100  100 100 
+  July 15, 1996  0  0  100 100 
+  100 100 100  64  0  100 100 100 100  94  100 100 100  0  100 100 100 100 100 
+  July 15, 1997 
+  100 100 100  38  0  100 100 100 100  67  100 100  99  0  100  100 100 
+  July 15, 1998  0  0  100 100 100 
+  18  0  100 100 100 100  49  100 100  99 
+  July 15, 1999  100 100  86  35  100 100  98  0  0  100  100 100 100 
+  100 100 100 100  100 
+  100 100  65  1  0 
+  July 15, 2000  0  0  100 100 100 100 100 
+  0  0  100 100 100  81  25  100 100  98 
+  July 15, 2001  100 100  45  0  0  100 100 100 100 100 
+  100  65  18  100 100  97 
+  100 100  28  0  0  100 100  100 100 100 
+  July 15, 2002  0  0  100 100 
+  100 100  12  0  0  100 100 100  52  13  100 100  97  100 100 100 
+  July 15, 2003  42  9  100 100  97  0  100 100 
+  100  98  0  0  0  100 100  96 
+  July 15, 2004  100 100 
+  6  100 100  96  0  0  100 100 100 
+  100  82  0  0  0  100 100  77  33  100 100 100 
+  July 15, 2005  0  0  100 100 
+  100  67  0  0  0  100 100  60  26  S  100 100  96  100 100 100 
+  July 15, 2006  0  0  100 100 
+  100  52  0  0  0  100 100  44 21  3  100 100  96  100 100 100 
+  July 15, 2007  0  0  100 100 
+  100 37  0  0  0  100 100  30  16  2  100 100  95  100 100 100 
+  July 15, 2008  0  0  100 100 
+  100 22  0  0  0  100 100  16  13  2  100 100  95  100 100 100 
+  July 15, 2009  100  95  0  0  100 100 
+  100  8  0  0  0  100 100  5  10  1  100 
+  July 15, 2010  100 100 100 
+  0  8  1  100 100  86  0  0  100 100 
+  100  0  0  0  0  100  92 
+  July 15, 2011  O  6  0  100 100  72  0  0  100 100 100 100 100 
+  100  0  0  0  0  100  72 
+  July 15, 2012  100 100 100 100 
+  0  4  0  100 100  59  0  0  100 
+  100  0  0  0  0  100  53  100 100 100 
+  July 15, 2013  0  0  100 100 
+  93  0  0  0  0  100  33  0  3  0  100 100  48  100 100 
+  July 15, 2014  37  0  0  100 100 100 
+  63  0  0  0  0  100  14  0  2  0  100 100  100 100 100 
+  July 15, 2015  1  0  100  93  28  0  0  100 100 
+  29  0  0  0  0  100  0  0 
+  July 15, 2016.  0  100 100 100 100 100 
+  0  1  0  100  66  19  0 
+  0  0  0  0  87  0  100 
+  July 15, 2017  0  100 100 100 100 
+  0  0  0  0  0  28  0  0  0  0  100  40  11  0  100 100  26 
+  July 15, 2018  0  0  100 100 
+  0  0  0  0  0  0  0  0  0  0  49  13  3 
+  July 15, 2019  0  0  0  0 
+  0  0  0  0  0  0  0  0  0 
+  0  0  0  0  0  0  0  0  0  0 
+  July 15, 2020  0  0  0  0 
+  0  0  0  0  0  0  0  0  0  0  0  0  0 
+  July 15, 2021 
+
+  Weighted Average  29.6 28.8 
+  9.9 29.1 27.7 23.8  1.9 1.5  29.6 29.6 29.6 
+  17.2 11.0 7.7  5.3 27.7 23.2 16.9 14.4 
+  Life  25.4 
+  reduction if any, of the principal amount of such Multiclass 
+  PC is determined by (a) multiplying the 
+  t The weighted average life of a Multiclass 
+  Payment Date, (b) summing the results and (c) dividing the sum by 
+  of years from the date of issuance to such 
+  PC on each Payment Date by the number 
+  principal amount referred to in clause (a). 
+  the aggregate amount of the reductions in 
+  and percentages of original principal amounts 
+  Multiclass PCs represent the weighted average lives 
+  tt The figures shown for the Class 177-H  benefical 
+  whole and are not likely to reflect the experience of any beneficial owner. Because 
+  outstanding of the Class 177-H Multiclass PCs taken as  "The Retail 
+  principal payments subject to the payment priorities and allocations described under 
+  owners of the Class 177-H Multiclass PCs will receive 
+  beneficial owners. 
+  the Class 177-H Multiclass PCs will vary among 
+  Class PCs" herein, the weighted average lives of 
+
+  S-21 
+
+  .-
+
+CERTAIN FEDERAL INCOME TAX CONSEQUENCES 
+
+General 
+  The Multiclass PC Pool will qualify as a REMIC for federal income tax purposes. For purposes of 
+Section 860G(a)(1) of the Code, the Regular Class PCs will be treated as "regular interests" in the Multiclass 
+PC Pool and will be treated as debt instruments for federal income tax purposes. The Class 177-R Multiclass 
+PCs will be treated as "residual interests" in the Multiclass PC Pool for purposes of Section 860G(a)(2) of 
+the Code. 
+  Freddie Mac intends to report all income with respect to the Regular Class PCs as original issue 
+discount. While the issue is not free from doubt with respect to the Regular Class PCs other than the Class 
+177-I Multiclass PCs, this approach has been adopted because the Proposed Regulations (as defined under 
+"Certain Federal Income Tax Consequences-Taxation of Regular Class PCs-Original Issue Discount" 
+in the Multiclass PC Offering Circular) would treat all interest payments with respect to a Regular Class 
+PC as includible in its stated redemption price at maturity. This treatment occurs under the Proposed 
+Regulations because the interval between the date of formation of the Multiclass PC Pool and the first 
+Payment Date, which  the interval between  Payment Dates, is treated as consisting of a 
+short accrual period and a full accrual period and no interest payment is distributable at the end of the 
+short accrual period. This approach may result in more interest being allocated to the first accrual period 
+and less to subsequent accrual periods. Beneficial owners of the Class 177-H Multiclass PCs will recognize 
+original issue and market discount (if any) in the same manner as beneficial owners of other Regular Class 
+PCs. For purposes of the original issue and market discount rules, a payment in full of a Class 177-H 
+Multiclass PC will be treated as a prepayment. The Prepayment Assumption (as defined under "Certain 
+Federal Income Tax Consequences-Taxation of Regular Class PCs-Original Issue Discount" in the 
+Multiclass PC Offering Circular) that is to be used in computing the rate of accrual of original issue discount 
+is 150% PSA. No representation is made as to whether the Mortgages will prepay at that or any other rate. 
+A purchaser of two or more  of Regular Class PCs upon initial issuance should be aware that the 
+Proposed Regulations may treat such Regular Class PCs as a single debt instrument for purposes of the 
+original issue discount provisions. For a further discussion of original issue discount, see "Certain Federal 
+Income Tax Consequences-Taxation of Regular Class PCs-Original Issue Discount" in the Multiclass 
+PC Offering Circular. 
+  As a consequence of the election to treat the Multiclass PC Pool as a REMIC, the Multiclass PCs will 
+generally be treated as "qualifying real property loans" for mutual savings banks and domestic building 
+and loan associations, "regular or residual interests in a REMIC" for domestic building and loan associations, 
+"real estate assets" for real estate investment trusts and, except in the case of the Class 177-R Multiclass 
+PCs, "qualified mortgages" for other REMICs. See "Certain Federal Income Tax Consequences-Status 
+of Multiclass PCs" in the Multiclass PC Offering Circular. 
+
+The Class 177-R Multiclass PCs 
+  Special tax considerations apply to an investment in the Class 177-R Multiclass PCs for all types of 
+investors. In certain circumstances, the method of taxation of the Class 177-R Multiclass PCs can produce 
+a significantly less favorable after-tax return for beneficial owners of the Class 177-R Multiclass PCs than 
+would be the case if (i) the Class 177-R Multiclass PCs were taxable as debt instruments or (ii) no portion of 
+the taxable income on the Class 177-R Multiclass PCs in each period were treated as  inclusions." 
+In certain periods, taxable income and the resulting tax liability on a Class 177-R Multiclass PC are likely 
+to exceed payments received thereon. See "Certain Federal Income Tax Consequences-Taxation of Residual 
+Class PCs" in the Multiclass PC Offering Circular. In addition, a substantial tax may be imposed on certain 
+transferors of the Class 177-R Multiclass PCs and certain beneficial owners of the Class 177-R Multiclass 
+PCs that are "pass-thru entities." See "Certain Federal Income Tax Consequences-Transfers of Residual 
+Class PCs" in the Multiclass PC Offering Circular.  Investors should consult their tax advisors before 
+purchasing a Class 177-R Multiclass PC. 
+  The fair market value of the Class 177-R Multiclass PCs will be less than 2% of the aggregate fair 
+market value of the Multiclass PCs as of the closing of this offering. Consequently, all of the taxable income 
+
+  S-22
+
+0 
+  of the Multiclass PC Pool allocated to the beneficial owner of a Class 177-R Multiclass PC may be treated 
+  as  inclusions" for any calendar quarter (and, as a result, not eligible for offset by losses from other 
+  activities). Moreover, it would appear that the special rule permitting thrift institutions to use net operating 
+  losses to offset their taxable income from the Class 177-R Multiclass PCs may not be available. See "Certain 
+  Federal Income Tax Consequences-Taxation of Residual Class PCs-Limitations on Offset or Exemption 
+  of REMIC Income" in the Multiclass PC Offering Circular. The federal income tax consequences of any 
+  consideration paid to a transferee on a transfer of a Class 177-R Multiclass PC are unclear; any transferee 
+  receiving such consideration should consult its tax advisors. 
+  Certain amounts distributed on the Class 177-R Multiclass PCs may qualify as "portfolio interest." 
+  Provided that the conditions described in the Multiclass PC Offering Circular under the heading "Certain 
+  Federal Income Tax Consequences-Taxation of Certain Foreign Investors-Regular Class PCs" are met 
+  with respect to the Class 177-R Multiclass PCs, the portion of any such distribution that does not constitute 
+  an  inclusion" would be exempt from the 30 percent (or lower) withholding rate to the extent the 
+  Mortgages were originated after July 18, 1984. See "Certain Federal Income Tax Consequences-Taxation 
+  of Residual Class PCs-Limitations on Offset or Exemption of REMIC Income" in the Multiclass PC 
+  Offering Circular. 
+  The Holders of the Class 177-R Multiclass PCs will be considered to be the holders of the residual 
+  interest in a REMIC. Pursuant to the Multiclass PC Agreement, Freddie Mac will be obligated to provide 
+  to such Holders such information as Freddie Mac deems necessary or appropriate to enable them to prepare 
+  any reports regarding the Multiclass PCs that may be required under the Code or applicable Treasury 
+  regulations. Freddie Mac has no present intention to hold the Class 177-R Multiclass PCs, and applicable 
+  law may not permit Freddie Mac to perform tax administrative functions for the Multiclass PC Pool. 
+  Accordingly, the Holders of the Class 177-R Multiclass PCs may have certain tax administrative obligations 
+  (for which Freddie Mac will act as attorney-in-fact and agent).  See "Certain Federal Income Tax 
+  Consequences" in the Multiclass PC Offering Circular. 
+
+  LEGALITY OF INVESTMENT; REGULATORY CONSTRAINTS; ERISA CONSIDERATIONS 
+  Investors should consult with their own legal advisors in determining whether and to what extent the 
+  Multiclass PCs constitute legal investments for such investors. In particular, any financial institution which 
+  is subject to the jurisdiction of the Comptroller of the Currency, the Board of Governors of the Federal 
+  Reserve System, the Federal Deposit Insurance Corporation, the Office of Thrift Supervision (a successor 
+  agency, as of August 9, 1989, to the Federal Home Loan Bank Board), the National Credit Union 
+  Administration or other agencies with similar authority should review any applicable rules, guidelines and 
+  regulations prior to purchasing the Multiclass PCs.  See "Legality of Investment" and "Regulatory 
+  Constraints" in the Multiclass PC Offering Circular. Fiduciaries of ERISA plans should review "ERISA 
+  Considerations" in the Multiclass PC Offering Circular. 
+
+  . 
+
+  S-23
+
+PLAN OF DISTRIBUTION 
+  Subject to the terms and conditions set forth in the Purchase Agreement between Freddie Mac and 
+Prudential-Bache Securities Inc., Freddie Mac has agreed to sell, and Prudential-Bache Securities Inc. has 
+agreed to purchase, all of the Multiclass PCs offered hereby, if any are sold and purchased. 
+  Prudential-Bache Securities Inc. proposes to offer the Regular Class PCs (other than the Class 177-I 
+Multiclass PCs) in part directly to purchasers at the initial public offering prices set forth on the cover page 
+of this Offering Circular Supplement, plus accrued interest from June 15, 1990, and in part to certain 
+securities dealers (which may include Freddie Mac through its Security Sales and Trading Group) at such 
+prices less concessions not in  of those set forth in Table 5 below. Prudential-Bache Securities Inc. 
+may allow, and such dealers may reallow, concessions not in  of those set forth below on sales to 
+certain of the dealers. After the Regular Class PCs are released for sale to the public, the offering prices 
+and other selling terms may be varied from time to time by Prudential-Bache Securities Inc. 
+
+  Table 5 
+  Concession  Reallowance 
+  (Percentage of  (Percentage of 
+  Class  Principal Amount)  Principal Amount) 
+  177-A  0.093750%  0.046875% 
+  177-B  0.125000%  0.062500% 
+  177-C  0.187500%  0.093750% 
+  177-D  0.187500%  0.093750% 
+  177-E  0.250000%  0.125000% 
+  177-F  0.312500%  0.156250% 
+  177-G  0.312500%  0.156250% 
+  177-H  3.000000%  1.500000% 
+  The Class 177-I and Class 177-R Multiclass PCs are being offered by Prudential-Bache Securities Inc. 
+from time to time in negotiated transactions at varying prices to be determined at the time of sale. 
+Prudential-Bache Securities Inc. may effect such transactions by selling such Multiclass PCs to or through 
+dealers, and such dealers may receive compensation in the form of discounts, concessions or commissions 
+from any purchasers of such Multiclass PCs for whom they may act as agents. 
+  The Purchase Agreement provides that Freddie Mac will indemnify Prudential-Bache Securities Inc. 
+against certain liabilities. 
+  Prudential-Bache Capital Funding is the name under which Prudential-Bache Securities Inc. conducts 
+its corporate, governmental and institutional business. 
+
+  LEGAL MATTERS 
+
+  The legality of the Multiclass PCs will be passed upon for Freddie Mac by Maud Mater, Esq., Senior 
+Vice President-General Counsel and Secretary of Freddie Mac.  Certain legal matters relating to the 
+Multiclass PCs will be passed upon for Prudential-Bache Securities Inc. by Cleary, Gottlieb, Steen & 
+Hamilton. The material federal income tax consequences of the Multiclass PCs will be passed upon for 
+Freddie Mac by Cadwalader, Wickersham & Taft. 
+
+  S-24
+
+No dealer, salesperson or other person has been 
+ authorized to give any information or to make any  $400,000,000 
+ representations on behalf of Freddie Mac, other than 
+ those contained in this Offering Circular Supplement, 
+ the Multiclass PC Offering Circular, the PC Offering 
+ Circular, the Giant PC Offering Circular, Freddie Mac's 
+ current Information Statement or any supplement to  Federal Home 
+ any of the foregoing, and, if given or made, such 
+ information or representations must not be relied upon  Loan Mortgage 
+ as having been authorized by Freddie Mac or Pruden- 
+ tial-Bache Securities Inc. Neither this Offering Circular Corporation 
+ Supplement nor the Multiclass PC Offering Circular 
+ constitutes an offer to sell or a solicitation of any offer 
+ to buy any security other than the Multiclass PCs 
+ offered by such documents, nor do they constitute an  Multiclass Mortgage 
+ offer to sell or a solicitation of any offer to buy the 
+ Multiclass PCs by anyone in any jurisdiction in which  Participation Certificates 
+ such offer or solicitation is not authorized, or in which (Guaranteed), Series 177 
+ the person making such offer or solicitation is not 
+ qualified to do, so, or to any person to whom it is 
+ unlawful to make such offer or solicitation. Neither 
+ the delivery of this Offering Circular Supplement nor 
+ any sale made hereunder shall, under any circum- 
+ stances, create an implication that the information 
+ herein or in the Multiclass PC Offering Circular is 
+ correct as of any time subsequent to the dates hereof 
+ or thereof. 
+
+  TABLE OF CONTENTS 
+
+  Page 
+
+  Offering Circular Supplement  Freddie 
+ Description of the Multiclass PCs  S-3 
+  General  S-3 
+  Form of Multiclass PCs; Holders  S-3 
+  Minimum Principal Amounts and Transfers S-4  Mac 
+  The Retail Class PCs.  S-4 
+  The PCs and Giant PCs.  S-9 
+  Payments Generally; Multiclass PC Pool Factors S-9 
+  Method of Payment; Record Date  S-10 
+  Payments of Interest  S-10 
+  Payments of Principal  S-10 
+  Guarantees  S-15 
+  The Class 177-R Multiclass PCs  S-15 
+  Optional Redemption  S-15 
+  Prepayment and Yield Considerations and Risks S-16 
+  Final Payment Dates and Weighted Average Lives S-18 
+Certain Federal Income Tax Consequences  S-22 
+  General  S-22 
+  The Class 177-R Multiclass PCs  S-22 
+ Legality of Investment; Regulatory Constraints; 
+  ERISA Considerations  S-23 
+Plan of Distribution  S-24 
+Legal Matters  S-24 
+  Multiclass PC Offering Circular 
+Offering Circular Supplement  3 
+Offering Circular Summary  3 
+Federal Home Loan Mortgage Corporation.  8 
+Availability of Information and Incorporation by Reference 8 
+Description of Multiclass PCs  8 
+The Multiclass PC Agreement.  13 
+Certain Federal Income Tax Consequences  15 
+ERISA Considerations  25  Prudential-Bache Capital Funding 
+Legality of Investment  26 
+Regulatory Constraints  26 
+Federal Securities Laws  27 
+Distribution Arrangements  27 
+Exhibit A-Multiclass Mortgage Participation Certificate 
+  Agreement  A-1 
+
+Freddie Mac's Mortgage Participation Certificates Offering Circular 
+dated June 30, 1989 follows Exhibit A.  May 17, 1990

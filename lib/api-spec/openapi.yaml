@@ -3,13 +3,15 @@ info:
   # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: REMIC Intelligence Platform API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: remic
+    description: REMIC document intelligence operations
 paths:
   /healthz:
     get:
@@ -24,6 +26,129 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+  /deals:
+    get:
+      operationId: getDeals
+      tags: [remic]
+      summary: List REMIC deals
+      parameters:
+        - name: issuer
+          in: query
+          schema:
+            type: string
+        - name: status
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: REMIC deals
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Deal"
+  /deals/{dealId}:
+    get:
+      operationId: getDeal
+      tags: [remic]
+      summary: Get a REMIC deal
+      parameters:
+        - name: dealId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: REMIC deal detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DealDetail"
+        "404":
+          description: Deal not found
+  /extracts:
+    get:
+      operationId: getExtracts
+      tags: [remic]
+      summary: Get extracted fields
+      parameters:
+        - name: dealId
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Extracted field records
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ExtractField"
+  /mappings:
+    get:
+      operationId: getMappings
+      tags: [remic]
+      summary: Get source to normalized field mappings
+      parameters:
+        - name: status
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Mapping review records
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/MappingRecord"
+  /chat:
+    post:
+      operationId: postChat
+      tags: [remic]
+      summary: Ask the REMIC analysis assistant
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChatInput"
+      responses:
+        "200":
+          description: Assistant response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ChatResponse"
+  /dashboard:
+    get:
+      operationId: getDashboard
+      tags: [remic]
+      summary: Get dashboard analytics
+      responses:
+        "200":
+          description: Dashboard metrics and chart data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Dashboard"
 components:
   schemas:
     HealthStatus:
@@ -33,4 +158,184 @@ components:
           type: string
       required:
         - status
+    Deal:
+      type: object
+      required: [id, name, trustName, issuer, dealType, processingStatus, documentCount, totalBalance, accuracy, processedAt]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        trustName: { type: string }
+        issuer: { type: string }
+        dealType: { type: string }
+        processingStatus: { type: string }
+        documentCount: { type: integer }
+        totalBalance: { type: number }
+        accuracy: { type: number }
+        processedAt: { type: string }
+        classCount: { type: integer }
+        mortgageType: { type: string }
+    DealDetail:
+      allOf:
+        - $ref: "#/components/schemas/Deal"
+        - type: object
+          required: [transaction, classes, collateral, distribution, documents]
+          properties:
+            transaction:
+              $ref: "#/components/schemas/Transaction"
+            classes:
+              type: array
+              items:
+                $ref: "#/components/schemas/BondClass"
+            collateral:
+              $ref: "#/components/schemas/Collateral"
+            distribution:
+              $ref: "#/components/schemas/Distribution"
+            documents:
+              type: array
+              items:
+                $ref: "#/components/schemas/Document"
+    Transaction:
+      type: object
+      required: [seriesName, issuerName, settlementDate, closingDate, distributionDate, offeringAmount]
+      properties:
+        seriesName: { type: string }
+        issuerName: { type: string }
+        settlementDate: { type: string }
+        closingDate: { type: string }
+        distributionDate: { type: string }
+        offeringAmount: { type: number }
+        sourceDocument: { type: string }
+        identifier: { type: string }
+    BondClass:
+      type: object
+      required: [name, originalBalance, coupon, principalType, interestType, finalPaymentDate, cusip]
+      properties:
+        name: { type: string }
+        originalBalance: { type: number }
+        currentBalance: { type: number }
+        coupon: { type: string }
+        principalType: { type: string }
+        interestType: { type: string }
+        finalPaymentDate: { type: string }
+        cusip: { type: string }
+        confidence: { type: number }
+    Collateral:
+      type: object
+      required: [mortgageCount, originalPoolBalance, mortgageType, weightedAverageCoupon, weightedAverageMaturity, geographicMix, creditEnhancement]
+      properties:
+        mortgageCount: { type: integer }
+        originalPoolBalance: { type: number }
+        mortgageType: { type: string }
+        weightedAverageCoupon: { type: string }
+        weightedAverageMaturity: { type: string }
+        geographicMix:
+          type: array
+          items:
+            $ref: "#/components/schemas/DistributionPoint"
+        creditEnhancement: { type: string }
+        delinquencyRate: { type: string }
+    Distribution:
+      type: object
+      required: [principal, interest, prepaymentAssumption]
+      properties:
+        principal: { type: string }
+        interest: { type: string }
+        prepaymentAssumption: { type: string }
+        paymentPriority: { type: string }
+    Document:
+      type: object
+      required: [id, name, type, status, pages, processedAt]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        type: { type: string }
+        status: { type: string }
+        pages: { type: integer }
+        processedAt: { type: string }
+    ExtractField:
+      type: object
+      required: [id, dealId, field, label, value, category, confidence, method, source]
+      properties:
+        id: { type: string }
+        dealId: { type: string }
+        field: { type: string }
+        label: { type: string }
+        value: {}
+        category: { type: string }
+        confidence: { type: number }
+        method: { type: string }
+        source: { type: string }
+        status: { type: string }
+    MappingRecord:
+      type: object
+      required: [id, sourceField, targetField, status, confidence, quality, source]
+      properties:
+        id: { type: string }
+        sourceField: { type: string }
+        targetField: { type: ["string", "null"] }
+        status: { type: string }
+        confidence: { type: number }
+        quality: { type: string }
+        source: { type: string }
+        sampleValue: { type: ["string", "null"] }
+    DistributionPoint:
+      type: object
+      required: [label, value]
+      properties:
+        label: { type: string }
+        value: { type: number }
+    Dashboard:
+      type: object
+      required: [metrics, issuerMix, monthlyVolume, poolDistribution, mortgageMix, recentActivity]
+      properties:
+        metrics:
+          $ref: "#/components/schemas/DashboardMetrics"
+        issuerMix:
+          type: array
+          items:
+            $ref: "#/components/schemas/DistributionPoint"
+        monthlyVolume:
+          type: array
+          items:
+            $ref: "#/components/schemas/DistributionPoint"
+        poolDistribution:
+          type: array
+          items:
+            $ref: "#/components/schemas/DistributionPoint"
+        mortgageMix:
+          type: array
+          items:
+            $ref: "#/components/schemas/DistributionPoint"
+        recentActivity:
+          type: array
+          items:
+            $ref: "#/components/schemas/Deal"
+    DashboardMetrics:
+      type: object
+      required: [totalDeals, totalDocuments, freddieDeals, fannieDeals, extractionAccuracy, unmappedFields]
+      properties:
+        totalDeals: { type: integer }
+        totalDocuments: { type: integer }
+        freddieDeals: { type: integer }
+        fannieDeals: { type: integer }
+        extractionAccuracy: { type: number }
+        unmappedFields: { type: integer }
+    ChatInput:
+      type: object
+      required: [question]
+      properties:
+        question: { type: string, minLength: 1 }
+        dealId: { type: ["string", "null"] }
+    ChatResponse:
+      type: object
+      required: [answer, confidence, sources, retrievedRecords]
+      properties:
+        answer: { type: string }
+        confidence: { type: number }
+        sources:
+          type: array
+          items: { type: string }
+        retrievedRecords:
+          type: array
+          items: { type: string }
 
