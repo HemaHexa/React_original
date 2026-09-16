@@ -36,7 +36,7 @@ An enterprise REMIC document intelligence workspace for reviewing extracted secu
 ## Product
 
 - Overview dashboard with portfolio metrics, processing volume, issuer mix, mortgage mix, and recent deal activity.
-- Extract review with search, category context, confidence scores, source references, collapsible sections, and extracted-content vs. mapped-JSON comparison.
+- Extract review workbench with document preview, extracted-text comparison, field selection, confidence/source context, and extracted-content vs. normalized-JSON mapping.
 - Mapping review with mapped/pending quality states and source-to-normalized field relationships.
 - Dedicated visualizations page for processing volume, issuer mix, pool balance distribution, and collateral mix.
 - Analyst assistant with mocked grounded answers, confidence, citations, and retrieved record context.
