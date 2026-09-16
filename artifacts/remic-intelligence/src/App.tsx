@@ -8,6 +8,7 @@ import Assistant from '@/pages/assistant';
 import Dashboard from '@/pages/dashboard';
 import Extracts from '@/pages/extracts';
 import Mappings from '@/pages/mappings';
+import Visualizations from '@/pages/visualizations';
 import NotFound from '@/pages/not-found';
 import {
   Route,
@@ -28,6 +29,7 @@ function Router() {
           <Route path="/" component={Dashboard} />
           <Route path="/extracts" component={Extracts} />
           <Route path="/mappings" component={Mappings} />
+          <Route path="/visualizations" component={Visualizations} />
           <Route path="/assistant" component={Assistant} />
           <Route component={NotFound} />
         </Switch>
