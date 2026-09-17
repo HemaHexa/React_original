@@ -86,7 +86,7 @@ function displayValue(value: unknown) {
 function DocumentPane({ page, setPage, zoom, setZoom }: { page: number; setPage: (page: number) => void; zoom: number; setZoom: (zoom: number) => void }) {
   const pdfUrl = `${sourcePdfUrl}#page=${page}&zoom=${zoom}&toolbar=0&navpanes=0`;
   return (
-    <div className="min-w-0 border-b border-border bg-[#e7ebee] xl:border-b-0 xl:border-r">
+    <div className="min-w-0 border-b border-border bg-[#e7ebee] lg:border-b-0 lg:border-r">
       <div className="flex h-12 items-center justify-between border-b border-[#d2d8dd] bg-[#f7f8f9] px-3 text-[#5c6873]">
         <div className="flex items-center gap-1">
           <button type="button" className="grid h-7 w-7 place-items-center rounded hover:bg-[#e7ebee]" aria-label="Thumbnail view"><Grip size={15} /></button>
@@ -124,7 +124,7 @@ function DocumentPane({ page, setPage, zoom, setZoom }: { page: number; setPage:
 function ExtractedTextPane({ activeField, onSelect }: { activeField?: ReviewField; onSelect: (field: ReviewField) => void }) {
   const valueText = activeField ? displayValue(activeField.value) : 'No field selected';
   return (
-    <div className="min-w-0 border-b border-border xl:border-b-0 xl:border-r">
+    <div className="min-w-0 border-b border-border lg:border-b-0 lg:border-r">
       <div className="flex h-12 items-center justify-between border-b border-border bg-card px-4">
         <div className="flex items-center gap-2">
           <FileText size={15} className="text-accent" />
@@ -239,10 +239,10 @@ export default function Extracts() {
           <div><div className="flex items-center gap-2"><SlidersHorizontal size={15} className="text-accent" /><p className="text-sm font-semibold">Side-by-side document review</p></div><p className="mt-1 text-[11px] text-muted-foreground">Source PDF ↔ extracted text {mappingCollapsed ? '' : '↔ JSON field mapping'}</p></div>
           <div className="flex items-center gap-2 text-[10px] text-muted-foreground"><span className="h-2 w-2 rounded-full bg-accent" /> {visible.length} visible fields <button type="button" onClick={() => setMappingCollapsed((collapsed) => !collapsed)} className="ml-2 inline-flex items-center gap-1.5 rounded-md border border-border bg-background px-2.5 py-1.5 font-semibold text-foreground hover:bg-muted/50" data-testid="button-toggle-mapping-sidebar">{mappingCollapsed ? <PanelRightOpen size={13} /> : <PanelRightClose size={13} />}{mappingCollapsed ? 'Show mapping' : 'Collapse mapping'}</button></div>
         </div>
-        {visible.length === 0 ? <div className="p-4"><EmptyBlock title="No extracted fields match" detail="Try a broader search or select a different category." /></div> : <div className={`grid min-h-[720px] ${mappingCollapsed ? 'xl:grid-cols-[minmax(340px,1fr)_minmax(400px,1.08fr)_46px]' : 'xl:grid-cols-[minmax(320px,.92fr)_minmax(380px,1.08fr)_minmax(340px,.88fr)]'}`}>
+        {visible.length === 0 ? <div className="p-4"><EmptyBlock title="No extracted fields match" detail="Try a broader search or select a different category." /></div> : <div className={`grid min-h-[720px] ${mappingCollapsed ? 'lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)_46px]' : 'lg:grid-cols-[minmax(0,.92fr)_minmax(0,1.08fr)_minmax(0,.88fr)]'}`}>
           <DocumentPane page={page} setPage={setPage} zoom={zoom} setZoom={setZoom} />
           <ExtractedTextPane activeField={activeField} onSelect={(field) => setSelectedFieldId(field.id)} />
-          {mappingCollapsed ? <div className="hidden items-start justify-center border-l border-border bg-muted/20 pt-4 xl:flex"><button type="button" onClick={() => setMappingCollapsed(false)} className="grid h-8 w-8 place-items-center rounded-md border border-border bg-card text-muted-foreground hover:bg-muted" aria-label="Open mapping sidebar"><PanelRightOpen size={15} /></button></div> : <MappingPane fields={visible} activeField={activeField} onSelect={(field) => setSelectedFieldId(field.id)} onCollapse={() => setMappingCollapsed(true)} />}
+          {mappingCollapsed ? <div className="hidden items-start justify-center border-l border-border bg-muted/20 pt-4 lg:flex"><button type="button" onClick={() => setMappingCollapsed(false)} className="grid h-8 w-8 place-items-center rounded-md border border-border bg-card text-muted-foreground hover:bg-muted" aria-label="Open mapping sidebar"><PanelRightOpen size={15} /></button></div> : <MappingPane fields={visible} activeField={activeField} onSelect={(field) => setSelectedFieldId(field.id)} onCollapse={() => setMappingCollapsed(true)} />}
         </div>}
       </section>
 

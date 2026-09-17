@@ -1,5 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react';
-import { BarChart3, Bot, FileSearch, GitBranch, LayoutDashboard, Menu, X } from 'lucide-react';
+import { BarChart3, Bot, FileSearch, GitBranch, LayoutDashboard, Menu, PanelLeftClose, PanelLeftOpen, X } from 'lucide-react';
 import { Link, useLocation } from 'wouter';
 
 const navItems = [
@@ -13,6 +13,7 @@ const navItems = [
 export function AppShell({ children }: { children: ReactNode }) {
   const [location] = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const pageLabel = useMemo(
     () => navItems.find((item) => item.href === location)?.label ?? 'Overview',
     [location],
@@ -20,11 +21,11 @@ export function AppShell({ children }: { children: ReactNode }) {
 
   return (
     <div className="min-h-[100dvh] bg-background text-foreground">
-      <aside className={`fixed inset-y-0 left-0 z-40 flex w-[252px] flex-col border-r border-sidebar-border bg-sidebar text-sidebar-foreground transition-transform duration-200 lg:translate-x-0 ${mobileOpen ? 'translate-x-0' : '-translate-x-full'}`}>
-        <div className="flex h-[76px] items-center justify-between border-b border-sidebar-border px-6">
+      <aside className={`fixed inset-y-0 left-0 z-40 flex flex-col border-r border-sidebar-border bg-sidebar text-sidebar-foreground transition-[width,transform] duration-200 lg:translate-x-0 ${sidebarCollapsed ? 'lg:w-[76px]' : 'lg:w-[252px]'} ${mobileOpen ? 'translate-x-0 w-[252px]' : '-translate-x-full w-[252px]'}`}>
+        <div className={`flex h-[76px] items-center border-b border-sidebar-border ${sidebarCollapsed ? 'justify-center px-3' : 'justify-between px-6'}`}>
           <Link href="/" data-testid="link-brand" className="flex items-center gap-3">
             <span className="grid h-9 w-9 place-items-center rounded-lg bg-sidebar-primary font-bold text-sidebar-primary-foreground">R</span>
-            <span>
+            <span className={sidebarCollapsed ? 'hidden' : ''}>
               <span className="block display text-[17px] font-semibold tracking-tight text-white">REMIC</span>
               <span className="mono block text-[9px] uppercase tracking-[.2em] text-sidebar-foreground/65">intelligence</span>
             </span>
@@ -33,32 +34,35 @@ export function AppShell({ children }: { children: ReactNode }) {
             <X size={18} />
           </button>
         </div>
-        <div className="px-4 pt-7">
-          <p className="mono mb-3 px-2 text-[10px] uppercase tracking-[.16em] text-sidebar-foreground/45">Workspace</p>
+        <div className={`pt-7 ${sidebarCollapsed ? 'px-3' : 'px-4'}`}>
+          <p className={`mono mb-3 px-2 text-[10px] uppercase tracking-[.16em] text-sidebar-foreground/45 ${sidebarCollapsed ? 'sr-only' : ''}`}>Workspace</p>
           <nav className="space-y-1">
             {navItems.map((item) => {
               const active = location === item.href;
               const Icon = item.icon;
               return (
-                <Link key={item.href} href={item.href} onClick={() => setMobileOpen(false)} data-testid={`link-nav-${item.label.toLowerCase().replaceAll(' ', '-')}`} className={`group flex items-center gap-3 rounded-md px-3 py-2.5 text-[13px] font-medium ${active ? 'bg-sidebar-accent text-white' : 'text-sidebar-foreground/70 hover:bg-sidebar-accent/70 hover:text-white'}`}>
+                <Link key={item.href} href={item.href} title={sidebarCollapsed ? item.label : undefined} onClick={() => setMobileOpen(false)} data-testid={`link-nav-${item.label.toLowerCase().replaceAll(' ', '-')}`} className={`group flex items-center gap-3 rounded-md px-3 py-2.5 text-[13px] font-medium ${sidebarCollapsed ? 'justify-center' : ''} ${active ? 'bg-sidebar-accent text-white' : 'text-sidebar-foreground/70 hover:bg-sidebar-accent/70 hover:text-white'}`}>
                   <Icon size={17} strokeWidth={active ? 2.2 : 1.8} className={active ? 'text-sidebar-primary' : ''} />
-                  <span>{item.label}</span>
-                  {active && <span className="ml-auto h-1.5 w-1.5 rounded-full bg-sidebar-primary" />}
+                  <span className={sidebarCollapsed ? 'hidden' : ''}>{item.label}</span>
+                  {active && !sidebarCollapsed && <span className="ml-auto h-1.5 w-1.5 rounded-full bg-sidebar-primary" />}
                 </Link>
               );
             })}
           </nav>
         </div>
-        <div className="mt-auto border-t border-sidebar-border px-6 py-5">
+        <div className={`mt-auto border-t border-sidebar-border px-6 py-5 ${sidebarCollapsed ? 'hidden' : ''}`}>
           <p className="mono text-[9px] uppercase tracking-[.15em] text-sidebar-foreground/40">Document intelligence workspace</p>
           <p className="mt-2 text-[11px] leading-relaxed text-sidebar-foreground/60">Review extracted deal data with source-level context.</p>
         </div>
       </aside>
 
-      <div className="lg:pl-[252px]">
+      <div className={`transition-[padding] duration-200 ${sidebarCollapsed ? 'lg:pl-[76px]' : 'lg:pl-[252px]'}`}>
         <header className="sticky top-0 z-30 flex h-[76px] items-center border-b border-border bg-background/95 px-5 backdrop-blur lg:px-8">
           <div className="flex min-w-0 items-center gap-3">
             <button type="button" onClick={() => setMobileOpen(true)} className="rounded-md border border-border bg-card p-2 lg:hidden" data-testid="button-open-menu"><Menu size={18} /></button>
+            <button type="button" onClick={() => setSidebarCollapsed((collapsed) => !collapsed)} className="hidden rounded-md border border-border bg-card p-2 text-muted-foreground hover:bg-muted lg:grid" aria-label={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'} data-testid="button-toggle-sidebar">
+              {sidebarCollapsed ? <PanelLeftOpen size={17} /> : <PanelLeftClose size={17} />}
+            </button>
             <div className="min-w-0"><p className="mono text-[10px] uppercase tracking-[.15em] text-muted-foreground">REMIC / {pageLabel}</p><h1 className="truncate display text-[20px] font-semibold tracking-tight">{pageLabel}</h1></div>
           </div>
         </header>
