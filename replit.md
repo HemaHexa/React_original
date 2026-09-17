@@ -30,6 +30,7 @@ An enterprise REMIC document intelligence workspace for reviewing extracted secu
 ## Architecture decisions
 
 - The first deal detail is grounded in the uploaded Freddie Mac Series 177 extract, including the ten extracted classes, coupons, principal types, CUSIPs, dates, and source references.
+- Extract Review uses the uploaded Freddie Mac Series 4 PDF, its OCR text, and the 63-field LLM extraction payload for the document/text/JSON comparison workspace.
 - The API remains in-memory for this first build so the full review experience works without introducing persistence before the extraction pipeline is connected.
 - OpenAPI is the single API contract and generated React Query/Zod helpers are used by both the frontend and backend.
 
