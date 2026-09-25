@@ -216,9 +216,8 @@ export default function Extracts() {
   return (
     <div className="space-y-5">
       <section className="animate-rise-in">
-        <p className="mono text-[11px] uppercase tracking-[.16em] text-accent">Evidence layer</p>
         <h2 className="mt-1 display text-[30px] font-semibold tracking-tight">Extract review</h2>
-        <p className="mt-1 max-w-3xl text-[13px] text-muted-foreground">Compare the uploaded Series 4 PDF with its OCR text, then validate each extracted value against the normalized JSON field mapping.</p>
+        <p className="mt-1 max-w-3xl text-[13px] text-muted-foreground">Compare Freddie/Fannie documents with its OCR text, then validate each extracted value against the normalized JSON field mapping.</p>
       </section>
 
       <section className="rounded-lg border border-border bg-card p-4 animate-rise-in stagger-1">
@@ -228,10 +227,6 @@ export default function Extracts() {
           <label><span className="mb-1.5 block text-[10px] font-semibold uppercase tracking-[.12em] text-muted-foreground">Category</span><select value={category} onChange={(event) => setCategory(event.target.value)} data-testid="select-extract-category" className="h-10 w-full rounded-md border border-border bg-background px-3 text-[12px] outline-none focus:border-accent"><option value="all">All categories</option>{categories.map((item) => <option key={item} value={item}>{item}</option>)}</select></label>
           <button type="button" onClick={() => { setSearch(''); setCategory('all'); }} className="mt-[21px] flex h-10 items-center justify-center gap-2 rounded-md border border-border bg-background px-3 text-[11px] font-semibold text-muted-foreground hover:bg-muted/50" data-testid="button-clear-extract-filters"><Filter size={14} /> Clear</button>
         </div>
-      </section>
-
-      <section className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-md border border-accent/20 bg-accent/5 px-4 py-3 text-[11px] animate-rise-in stagger-2">
-        <span className="font-semibold text-primary">Freddie Mac Series 4</span><span className="text-muted-foreground">18 source pages</span><span className="text-muted-foreground">{reviewFields.length} extracted fields</span><span className="text-muted-foreground">{extractionPayload.metadata.extraction_mode}</span><span className="ml-auto mono text-[#197a67]">CUSIP 31340YAV1</span>
       </section>
 
       <section className="overflow-hidden rounded-lg border border-border bg-card shadow-[0_10px_30px_rgba(28,44,62,.05)] animate-rise-in stagger-3">
@@ -246,7 +241,7 @@ export default function Extracts() {
         </div>}
       </section>
 
-      <div className="flex items-center gap-2 px-1 text-[10px] text-muted-foreground"><ChevronLeft size={13} /> Select a field from the extracted text shortcuts or JSON review queue to compare its source value and normalized representation.</div>
+      
     </div>
   );
 }
