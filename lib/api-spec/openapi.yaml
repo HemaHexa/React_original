@@ -312,14 +312,14 @@ components:
             $ref: "#/components/schemas/Deal"
     DashboardMetrics:
       type: object
-      required: [totalDeals, totalDocuments, freddieDeals, fannieDeals, extractionAccuracy, unmappedFields]
+      required: [totalDeals, totalDocuments, freddieDeals, fannieDeals, extractionAccuracy, totalFields]
       properties:
         totalDeals: { type: integer }
         totalDocuments: { type: integer }
         freddieDeals: { type: integer }
         fannieDeals: { type: integer }
         extractionAccuracy: { type: number }
-        unmappedFields: { type: integer }
+        totalFields: { type: integer }
     ChatInput:
       type: object
       required: [question]

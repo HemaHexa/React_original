@@ -12,5 +12,5 @@ export interface DashboardMetrics {
   freddieDeals: number;
   fannieDeals: number;
   extractionAccuracy: number;
-  unmappedFields: number;
+  totalFields: number;
 }

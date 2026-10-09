@@ -188,7 +188,7 @@ export const GetDashboardResponse = zod.object({
   "freddieDeals": zod.number().int(),
   "fannieDeals": zod.number().int(),
   "extractionAccuracy": zod.number(),
-  "unmappedFields": zod.number().int()
+  "totalFields": zod.number().int()
 }),
   "issuerMix": zod.array(zod.object({
   "label": zod.string(),
