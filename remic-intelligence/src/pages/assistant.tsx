@@ -26,7 +26,7 @@ type Message = {
 
 const suggested = [
   "What is the deal size and settlement date?",
-  "Summarize the payment priority waterfall.",
+  "What are the top investor risk considerations flagged in this supplement?",
   "List the classes and their original balances.",
 ];
 
@@ -110,9 +110,9 @@ export default function Assistant() {
   }
 
   return (
-    <div className="space-y-6">
-      <section className="flex min-h-[640px] flex-col overflow-hidden rounded-lg border border-border bg-card animate-rise-in stagger-1">
-        <div className="flex items-center justify-between border-b border-border bg-muted/30 px-5 py-4">
+    <div className="h-[calc(100dvh-76px-3rem)] lg:h-[calc(100dvh-76px-4rem)]">
+      <section className="flex h-full min-h-0 flex-col overflow-hidden rounded-lg border border-border bg-card animate-rise-in stagger-1">
+        <div className="flex shrink-0 items-center justify-between border-b border-border bg-muted/30 px-5 py-4">
           <div className="flex items-center gap-3">
             <div className="grid h-9 w-9 place-items-center rounded-md bg-primary text-primary-foreground">
               <Bot size={18} />
@@ -139,7 +139,7 @@ export default function Assistant() {
         </button>
         </div>
 
-        <div className="flex-1 space-y-5 overflow-y-auto p-5 scrollbar-thin">
+        <div className="min-h-0 flex-1 space-y-5 overflow-y-auto p-5 scrollbar-thin">
           {messages.length === 0 ? (
             <div className="grid min-h-[360px] place-items-center">
               <div className="max-w-md text-center">
@@ -228,7 +228,7 @@ export default function Assistant() {
           )}
         </div>
 
-        <form onSubmit={ask} className="border-t border-border p-4">
+        <form onSubmit={ask} className="shrink-0 border-t border-border p-4">
           <div className="rounded-md border border-border bg-background focus-within:border-accent">
             <div className="flex flex-wrap items-center gap-2 border-b border-border px-3 py-2.5">
               <span className="text-[10px] font-semibold uppercase tracking-[.12em] text-muted-foreground">
@@ -274,12 +274,11 @@ export default function Assistant() {
               </button>
             </div>
           </div>
-          <div className="mt-2 flex items-center justify-between px-1 text-[10px] text-muted-foreground">
+          {/* <div className="mt-2 flex items-center justify-between px-1 text-[10px] text-muted-foreground">
             <span className="flex items-center gap-1">
               <CornerDownLeft size={12} /> Enter to ask · Shift+Enter for new line
             </span>
-            <span>POST /api/chat</span>
-          </div>
+          </div> */}
         </form>
       </section>
     </div>

@@ -175,9 +175,9 @@ export function AppShell({ children }: { children: ReactNode }) {
               <Menu size={18} />
             </button>
             <div className="min-w-0">
-              <p className="mono text-[10px] uppercase tracking-[.15em] text-muted-foreground">
+              {/* <p className="mono text-[10px] uppercase tracking-[.15em] text-muted-foreground">
                 REMIC / {activeItem.label}
-              </p>
+              </p> */}
               <h1 className="truncate display text-[20px] font-semibold tracking-tight">
                 {activeItem.label}
               </h1>
