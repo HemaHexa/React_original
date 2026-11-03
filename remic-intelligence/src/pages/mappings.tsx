@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { Filter, Search } from "lucide-react";
+import { Download, Filter, Search } from "lucide-react";
+import * as XLSX from "xlsx";
 import {
   DocumentSelect,
   EmptyBlock,
@@ -11,6 +12,7 @@ import {
   fieldsFilenameForDeal,
   getFieldsDocument,
   listDeals,
+  type RemicDeal,
   type RemicFieldValue,
   type RemicFieldsDocument,
 } from "@/lib/remic-api";
@@ -316,6 +318,101 @@ function walColumns(rows: WalRow[]) {
   return [...ordered, ...Array.from(keys)];
 }
 
+function excelCellValue(value: unknown): string | number | boolean {
+  if (value === null || value === undefined) return "";
+  if (typeof value === "string" || typeof value === "number" || typeof value === "boolean") {
+    return value;
+  }
+  return JSON.stringify(value);
+}
+
+function sanitizeSheetName(name: string, used: Set<string>) {
+  const cleaned = name.replace(/[\\/?*[\]:]/g, " ").trim().slice(0, 31) || "Sheet";
+  let candidate = cleaned;
+  let index = 2;
+  while (used.has(candidate.toLowerCase())) {
+    const suffix = ` (${index})`;
+    candidate = `${cleaned.slice(0, Math.max(1, 31 - suffix.length))}${suffix}`;
+    index += 1;
+  }
+  used.add(candidate.toLowerCase());
+  return candidate;
+}
+
+function exportMappingsWorkbook(deal: RemicDeal, groups: MappingGroups) {
+  const workbook = XLSX.utils.book_new();
+  const usedNames = new Set<string>();
+
+  if (groups.classes.length) {
+    const columns = CLASS_TABLE_COLUMNS.filter((column) =>
+      groups.classes.some((profile) => attrForClass(profile, column.key)),
+    );
+    const rows = groups.classes.map((profile) => {
+      const row: Record<string, string | number | boolean> = {
+        Class: profile.name,
+      };
+      columns.forEach((column) => {
+        row[column.label] = excelCellValue(
+          attrForClass(profile, column.key)?.value,
+        );
+      });
+      return row;
+    });
+    const sheet = XLSX.utils.json_to_sheet(rows);
+    XLSX.utils.book_append_sheet(
+      workbook,
+      sheet,
+      sanitizeSheetName("Classes", usedNames),
+    );
+  }
+
+  if (groups.walRows.length) {
+    const columns = walColumns(groups.walRows);
+    const rows = groups.walRows.map((row) => {
+      const mapped: Record<string, string | number | boolean> = {};
+      columns.forEach((column) => {
+        mapped[labelize(column.replace(/^psa_/, "PSA "))] = excelCellValue(
+          row[column],
+        );
+      });
+      return mapped;
+    });
+    const sheet = XLSX.utils.json_to_sheet(rows);
+    XLSX.utils.book_append_sheet(
+      workbook,
+      sheet,
+      sanitizeSheetName("Weighted average life", usedNames),
+    );
+  }
+
+  groups.sections.forEach((section) => {
+    if (!section.fields.length) return;
+    const rows = section.fields.map((field) => ({
+      Field: field.label,
+      Key: field.key,
+      Value: excelCellValue(field.value),
+      Source: field.source,
+    }));
+    const sheet = XLSX.utils.json_to_sheet(rows);
+    XLSX.utils.book_append_sheet(
+      workbook,
+      sheet,
+      sanitizeSheetName(section.title, usedNames),
+    );
+  });
+
+  if (!workbook.SheetNames.length) {
+    const sheet = XLSX.utils.aoa_to_sheet([["No mapping data available"]]);
+    XLSX.utils.book_append_sheet(workbook, sheet, "Mappings");
+  }
+
+  const stem = (deal.deal_name ?? deal.deal_id)
+    .replace(/[^\w.-]+/g, "_")
+    .replace(/_+/g, "_")
+    .replace(/^_|_$/g, "");
+  XLSX.writeFile(workbook, `${stem || "mappings"}-field-mappings.xlsx`);
+}
+
 function Bubble({
   label,
   active,
@@ -517,7 +614,7 @@ export default function Mappings() {
 
   const dealOptions = deals.map((deal) => ({
     id: deal.deal_id,
-    label: `${deal.deal_name ?? deal.deal_id} (${fieldsFilenameForDeal(deal)})`,
+    label: deal.deal_name ?? deal.deal_id,
   }));
 
   if (dealsQuery.isLoading) return <LoadingBlock rows={6} />;
@@ -534,22 +631,46 @@ export default function Mappings() {
     );
   }
 
+  const canExport =
+    Boolean(selectedDeal) &&
+    !fieldsQuery.isLoading &&
+    !fieldsQuery.isError &&
+    (groups.classes.length > 0 ||
+      groups.walRows.length > 0 ||
+      groups.sections.length > 0);
+
   return (
     <div className="space-y-5">
       <section className="animate-rise-in">
-        {dealOptions.length ? (
-          <DocumentSelect
-            value={selectedDeal?.deal_id ?? ""}
-            options={dealOptions}
-            onChange={setDealId}
-            testId="select-mapping-document"
-          />
-        ) : (
-          <EmptyBlock
-            title="No documents"
-            detail="Load deals into the database to review field mappings."
-          />
-        )}
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div className="min-w-0 flex-1">
+            {dealOptions.length ? (
+              <DocumentSelect
+                value={selectedDeal?.deal_id ?? ""}
+                options={dealOptions}
+                onChange={setDealId}
+                testId="select-mapping-document"
+              />
+            ) : (
+              <EmptyBlock
+                title="No documents"
+                detail="Load deals into the database to review field mappings."
+              />
+            )}
+          </div>
+          {selectedDeal ? (
+            <button
+              type="button"
+              onClick={() => exportMappingsWorkbook(selectedDeal, groups)}
+              disabled={!canExport}
+              data-testid="button-export-mappings-excel"
+              className="inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-md bg-primary px-4 text-[12px] font-semibold text-primary-foreground hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              <Download size={15} />
+              Export Excel
+            </button>
+          ) : null}
+        </div>
       </section>
 
       {selectedDeal ? (
@@ -561,7 +682,7 @@ export default function Mappings() {
                   {selectedDeal.deal_name ?? selectedDeal.deal_id}
                 </p>
                 <p className="mt-1 text-[11px] text-muted-foreground">
-                  {fieldsFilename} · {selectedDeal.issuer_name ?? "Issuer n/a"} ·{" "}
+                  {selectedDeal.issuer_name ?? "Issuer n/a"} ·{" "}
                   {groups.classes.length} classes
                 </p>
               </div>

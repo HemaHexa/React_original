@@ -132,6 +132,11 @@ export type RemicPacEntry = {
   [key: string]: unknown;
 };
 
+export type RemicChatHistoryMessage = {
+  role: "user" | "assistant";
+  content: string;
+};
+
 export type RemicChatResponse = {
   answer: string;
   deal_ids?: string[];
@@ -285,12 +290,17 @@ export function getExtract(sourceFilename: string, includeContent = false) {
   );
 }
 
-export function postChat(query: string, dealId?: string | null) {
+export function postChat(
+  query: string,
+  dealId?: string | null,
+  history: RemicChatHistoryMessage[] = [],
+) {
   return remicFetch<RemicChatResponse>("/api/chat", {
     method: "POST",
     body: JSON.stringify({
       query,
       deal_id: dealId || null,
+      history,
     }),
   });
 }
