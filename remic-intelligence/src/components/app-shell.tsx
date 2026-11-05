@@ -21,12 +21,12 @@ const navItems = [
     description: "Coverage metrics, recent processing, and deal register",
     icon: LayoutDashboard,
   },
-  {
-    href: "/upload",
-    label: "Document upload",
-    description: "Submit PDFs for extraction and review backend source files",
-    icon: FileUp,
-  },
+  // {
+  //   href: "/upload",
+  //   label: "Document upload",
+  //   description: "Submit PDFs for extraction and review backend source files",
+  //   icon: FileUp,
+  // },
   {
     href: "/extracts",
     label: "Extract review",

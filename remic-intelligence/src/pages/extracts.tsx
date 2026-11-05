@@ -116,6 +116,52 @@ function formatJson(value: unknown) {
   return JSON.stringify(value, null, 2);
 }
 
+function normalizePdfUrl(rawUrl?: string | null) {
+  if (!rawUrl) return undefined;
+
+  const value = rawUrl.trim().replace(/\\/g, "/");
+  if (!value) return undefined;
+
+  if (value.startsWith("http://") || value.startsWith("https://")) {
+    return value;
+  }
+
+  if (value.startsWith("/REMIC/files/")) {
+    return value.replace("/REMIC/files/", "/REMIC/api/files/");
+  }
+
+  if (value.startsWith("/files/")) {
+    return `/REMIC/api/${value.replace(/^\/+/, "")}`;
+  }
+
+  if (value.startsWith("/api/files/")) {
+    return value.startsWith("/REMIC/api/") ? value : `/REMIC${value}`;
+  }
+
+  if (value.startsWith("/REMIC/")) {
+    return value.includes("/api/") ? value : value.replace("/REMIC/", "/REMIC/api/");
+  }
+
+  const normalizedPath = value.replace(/^.*?(?:samples|files)\//i, "");
+  if (value.includes("samples/") || value.includes("files/")) {
+    const fileName = value.split(/(?:samples|files)\//i).pop();
+    if (fileName) {
+      return `/REMIC/api/files/samples/${encodeURIComponent(fileName)}`;
+    }
+  }
+
+  if (value.startsWith("data/") || value.startsWith("samples/") || value.endsWith(".pdf")) {
+    const fileName = value.split("/").pop() || value;
+    return `/REMIC/api/files/samples/${encodeURIComponent(fileName)}`;
+  }
+
+  if (!value.startsWith("/") && !value.startsWith(".") && !value.startsWith("../")) {
+    return `/REMIC/api/files/samples/${encodeURIComponent(value.split("/").pop() ?? value)}`;
+  }
+
+  return value;
+}
+
 function displayValue(value: unknown) {
   if (value === null || value === undefined) return "No value extracted";
   if (typeof value === "string") return value;
@@ -469,6 +515,14 @@ export default function Extracts() {
       (file) => file.name.toLowerCase() === pdfName.toLowerCase(),
     );
   }, [extractFilename, fieldsFilename, filesQuery.data, selectedDeal]);
+  const pdfUrl = useMemo(() => {
+    const fallbackPdfPath =
+      fieldsQuery.data?.pdf_path ??
+      (selectedDeal?.source_filename?.toLowerCase().endsWith(".pdf")
+        ? selectedDeal.source_filename
+        : undefined);
+    return normalizePdfUrl(originalPdf?.url ?? fallbackPdfPath);
+  }, [fieldsQuery.data?.pdf_path, originalPdf?.url, selectedDeal?.source_filename]);
 
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState("all");
@@ -742,7 +796,7 @@ export default function Extracts() {
                 rawExtractHtml={rawExtractHtml}
                 rawFilename={extractFilename}
                 pdfPath={fieldsQuery.data?.pdf_path}
-                pdfUrl={originalPdf?.url}
+                pdfUrl={pdfUrl}
                 filename={originalPdf?.name ?? extractFilename}
                 fields={visible}
                 activeField={activeField}
@@ -754,7 +808,7 @@ export default function Extracts() {
                 rawExtractHtml={rawExtractHtml}
                 rawFilename={extractFilename}
                 pdfPath={fieldsQuery.data?.pdf_path}
-                pdfUrl={originalPdf?.url}
+                pdfUrl={pdfUrl}
                 filename={originalPdf?.name ?? extractFilename}
                 fields={visible}
                 activeField={activeField}

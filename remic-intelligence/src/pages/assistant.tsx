@@ -15,8 +15,8 @@ import {
   EmptyBlock,
   ErrorBlock,
   LoadingBlock,
-  formatDate,
 } from "@/components/data-ui";
+import { formatDate } from "@/lib/formatters";
 import { listDeals, postChat } from "@/lib/remic-api";
 
 type Message = {

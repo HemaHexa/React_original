@@ -1,4 +1,13 @@
-/** Thin client for the live REMIC API at http://localhost:8000 (via Vite /api proxy). */
+/** Thin client for the live REMIC API served behind nginx at /REMIC/api. */
+
+const apiBase = (
+  import.meta.env.VITE_API_BASE || `${window.location.origin}/REMIC/api`
+).replace(/\/+$/, "");
+
+const toApiUrl = (path: string) => {
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  return `${apiBase}${normalized}`;
+};
 
 export type RemicDeal = {
   deal_id: string;
@@ -150,7 +159,7 @@ export type RemicChatResponse = {
 };
 
 async function remicFetch<T>(path: string, init?: RequestInit): Promise<T> {
-  const response = await fetch(path, {
+  const response = await fetch(toApiUrl(path), {
     ...init,
     headers: {
       Accept: "application/json",
@@ -253,7 +262,7 @@ export function getDocumentSection(stem: string, sectionId: string) {
 export async function extractPdf(file: File) {
   const formData = new FormData();
   formData.append("file", file);
-  const response = await fetch("/api/extract", {
+  const response = await fetch(toApiUrl("/extract"), {
     method: "POST",
     headers: { Accept: "application/json" },
     body: formData,

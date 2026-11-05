@@ -7,11 +7,10 @@ import {
   DealRow,
   EmptyBlock,
   ErrorBlock,
-  formatDate,
-  formatMoney,
   LoadingBlock,
   MetricCard,
 } from "@/components/data-ui";
+import { formatDate, formatMoney } from "@/lib/formatters";
 import {
   getDbInfo,
   listDeals,

@@ -1,6 +1,7 @@
 import { AlertCircle, ArrowDownRight, ArrowUpRight, Check, Clock3, FileText, Minus, RefreshCw } from 'lucide-react';
 import type { RemicDeal } from '@/lib/remic-api';
 import { parseDealSize } from '@/lib/remic-api';
+import { formatDate, formatMoney } from '@/lib/formatters';
 
 export function LoadingBlock({ rows = 3 }: { rows?: number }) {
   return <div className="space-y-3 animate-pulse">{Array.from({ length: rows }).map((_, index) => <div key={index} className="h-12 rounded-md bg-muted" />)}</div>;
@@ -49,21 +50,6 @@ export function DealRow({ deal, onClick }: { deal: RemicDeal; onClick?: () => vo
   </button>;
 }
 
-export function formatMoney(value?: number) {
-  if (value === undefined || Number.isNaN(value)) return '—';
-  if (value >= 1e9) return `$${(value / 1e9).toFixed(2)}B`;
-  if (value >= 1e6) return `$${(value / 1e6).toFixed(1)}M`;
-  return `$${value.toLocaleString()}`;
-}
-export function formatPercent(value?: number) {
-  if (value === undefined) return '—';
-  return `${((value <= 1 ? value : value / 100) * 100).toFixed(1)}%`;
-}
-export function formatDate(value?: string) {
-  if (!value) return '—';
-  const date = new Date(value);
-  return Number.isNaN(date.getTime()) ? value : date.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
-}
 export function ActivityIcon({ status }: { status?: string }) {
   const okay = (status ?? '').toLowerCase().includes('complete') || (status ?? '').toLowerCase().includes('loaded');
   return okay ? <span className="grid h-6 w-6 place-items-center rounded-full bg-accent/15 text-[#16715f]"><Check size={13} /></span> : <span className="grid h-6 w-6 place-items-center rounded-full bg-[#f5e8cf] text-[#866127]"><Clock3 size={13} /></span>;

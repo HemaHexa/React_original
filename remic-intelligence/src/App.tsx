@@ -21,6 +21,16 @@ import {
 
 const queryClient = new QueryClient();
 
+const routerBase = (() => {
+  const configuredBase = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+  if (configuredBase && configuredBase !== '/') return configuredBase;
+
+  const currentPath = (window.location.pathname || '/').replace(/\/+$/, '');
+  if (!currentPath || currentPath === '/') return '';
+  const prefix = currentPath.split('/').slice(0, 2).join('/');
+  return prefix === '' ? '' : prefix;
+})();
+
 function Router() {
   return (
     // Keep a shared shell (sidebar, navbar) outside the boundary so it
@@ -51,7 +61,7 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+        <WouterRouter base={routerBase}>
           <Router />
         </WouterRouter>
         <Toaster />
