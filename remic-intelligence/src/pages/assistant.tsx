@@ -348,7 +348,7 @@ export default function Assistant() {
             data-testid="button-clear-chat"
             className="flex items-center gap-2 rounded-md border border-border px-3 py-2 text-[11px] font-semibold text-muted-foreground hover:bg-muted"
           >
-            <RotateCcw size={14} /> New thread
+            <RotateCcw size={14} /> New Chat
           </button>
         </div>
       </div>

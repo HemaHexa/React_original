@@ -9,6 +9,9 @@ const toApiUrl = (path: string) => {
   return `${apiBase}${normalized}`;
 };
 
+/** Full URL for the Fund Manager cashflow UI (opens as a standalone page). */
+export const fundManagerUrl = toApiUrl("/api/fund-manager/");
+
 export type RemicDeal = {
   deal_id: string;
   source_filename?: string | null;

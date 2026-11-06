@@ -2,8 +2,9 @@ import { useMemo, useState, type ReactNode } from "react";
 import {
   BarChart3,
   Bot,
+  Briefcase,
+  ExternalLink,
   FileSearch,
-  FileUp,
   GitBranch,
   BookOpenText,
   LayoutDashboard,
@@ -13,6 +14,7 @@ import {
   X,
 } from "lucide-react";
 import { Link, useLocation } from "wouter";
+import { fundManagerUrl } from "@/lib/remic-api";
 
 const navItems = [
   {
@@ -56,6 +58,15 @@ const navItems = [
     label: "Analyst assistant",
     description: "Ask deal questions grounded in retrieved evidence",
     icon: Bot,
+  },
+];
+
+const redirectItems = [
+  {
+    href: fundManagerUrl,
+    label: "Fund Manager",
+    description: "Open cashflow analytics in a new tab",
+    icon: Briefcase,
   },
 ];
 
@@ -133,6 +144,39 @@ export function AppShell({ children }: { children: ReactNode }) {
                     <span className="ml-auto h-1.5 w-1.5 rounded-full bg-sidebar-primary" />
                   )}
                 </Link>
+              );
+            })}
+          </nav>
+          <p
+            className={`mono mb-3 mt-7 px-2 text-[10px] uppercase tracking-[.16em] text-sidebar-foreground/45 ${sidebarCollapsed ? "sr-only" : ""}`}
+          >
+            Redirects
+          </p>
+          <nav className="space-y-1">
+            {redirectItems.map((item) => {
+              const Icon = item.icon;
+              return (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={sidebarCollapsed ? item.label : item.description}
+                  onClick={() => setMobileOpen(false)}
+                  data-testid={`link-nav-${item.label.toLowerCase().replaceAll(" ", "-")}`}
+                  className={`group flex items-center gap-3 rounded-md px-3 py-2.5 text-[13px] font-medium text-sidebar-foreground/70 hover:bg-sidebar-accent/70 hover:text-white ${sidebarCollapsed ? "justify-center" : ""}`}
+                >
+                  <Icon size={17} strokeWidth={1.8} />
+                  <span className={sidebarCollapsed ? "hidden" : ""}>
+                    {item.label}
+                  </span>
+                  {!sidebarCollapsed && (
+                    <ExternalLink
+                      size={13}
+                      className="ml-auto opacity-50 group-hover:opacity-80"
+                    />
+                  )}
+                </a>
               );
             })}
           </nav>
