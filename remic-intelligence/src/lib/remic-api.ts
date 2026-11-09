@@ -9,8 +9,11 @@ const toApiUrl = (path: string) => {
   return `${apiBase}${normalized}`;
 };
 
-/** Full URL for the Fund Manager cashflow UI (opens as a standalone page). */
-export const fundManagerUrl = toApiUrl("/api/fund-manager/");
+/** Frontend path for Fund Manager (proxied to /api/fund-manager by Vite/nginx). */
+export const fundManagerUrl = `${import.meta.env.BASE_URL}fund-manager`.replace(
+  /\/{2,}/g,
+  "/",
+);
 
 export type RemicDeal = {
   deal_id: string;
