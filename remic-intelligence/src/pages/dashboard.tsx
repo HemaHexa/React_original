@@ -86,6 +86,7 @@ export default function Dashboard() {
           label="Tracked deals"
           value={String(deals.length)}
           detail="Total deals"
+          tone="navy"
           trend="up"
         />
         <MetricCard
@@ -106,7 +107,7 @@ export default function Dashboard() {
           label="Total fields"
           value={String(totalFields ?? "—")}
           detail="Rows across DB tables"
-          tone="teal"
+          tone="red"
           trend="up"
         />
       </section>

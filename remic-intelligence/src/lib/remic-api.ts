@@ -10,7 +10,7 @@ const toApiUrl = (path: string) => {
 };
 
 /** Frontend path for Fund Manager (proxied to /api/fund-manager by Vite/nginx). */
-export const fundManagerUrl = `${import.meta.env.BASE_URL}fund-manager`.replace(
+export const fundManagerUrl = `${import.meta.env.BASE_URL}/api/fund-manager/`.replace(
   /\/{2,}/g,
   "/",
 );
