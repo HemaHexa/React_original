@@ -15,6 +15,12 @@ export const fundManagerUrl = `${import.meta.env.BASE_URL}/api/fund-manager/`.re
   "/",
 );
 
+/** Frontend path for Analyst (proxied to /api/analyst by Vite/nginx). */
+export const analystUrl = `${import.meta.env.BASE_URL}/api/analyst/`.replace(
+  /\/{2,}/g,
+  "/",
+);
+
 export type RemicDeal = {
   deal_id: string;
   source_filename?: string | null;

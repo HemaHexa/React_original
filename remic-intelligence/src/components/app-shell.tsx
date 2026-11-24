@@ -8,13 +8,14 @@ import {
   GitBranch,
   BookOpenText,
   LayoutDashboard,
+  TrendingUp,
   Menu,
   PanelLeftClose,
   PanelLeftOpen,
   X,
 } from "lucide-react";
 import { Link, useLocation } from "wouter";
-import { fundManagerUrl } from "@/lib/remic-api";
+import { fundManagerUrl, analystUrl } from "@/lib/remic-api";
 
 const navItems = [
   {
@@ -67,6 +68,12 @@ const redirectItems = [
     label: "Fund Manager",
     description: "Open cashflow analytics in a new tab",
     icon: Briefcase,
+  },
+  {
+    href: analystUrl,
+    label: "Analyst",
+    description: "Open analyst in a new tab",
+    icon: TrendingUp,
   },
 ];
 
