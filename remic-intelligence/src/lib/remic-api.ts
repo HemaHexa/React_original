@@ -21,6 +21,12 @@ export const analystUrl = `${import.meta.env.BASE_URL}/api/analyst/`.replace(
   "/",
 );
 
+/** Frontend path for Bond Trader (proxied to /api/bond-trader by Vite/nginx). */
+export const bondTraderUrl = `${import.meta.env.BASE_URL}/api/bond-trader/`.replace(
+  /\/{2,}/g,
+  "/",
+);
+
 export type RemicDeal = {
   deal_id: string;
   source_filename?: string | null;

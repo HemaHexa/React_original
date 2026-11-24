@@ -12,10 +12,11 @@ import {
   Menu,
   PanelLeftClose,
   PanelLeftOpen,
+  CircleDollarSign,
   X,
 } from "lucide-react";
 import { Link, useLocation } from "wouter";
-import { fundManagerUrl, analystUrl } from "@/lib/remic-api";
+import { fundManagerUrl, analystUrl, bondTraderUrl } from "@/lib/remic-api";
 
 const navItems = [
   {
@@ -60,6 +61,7 @@ const navItems = [
     description: "Ask deal questions grounded in retrieved evidence",
     icon: Bot,
   },
+  
 ];
 
 const redirectItems = [
@@ -74,6 +76,12 @@ const redirectItems = [
     label: "Analyst",
     description: "Open analyst in a new tab",
     icon: TrendingUp,
+  },
+  {
+    href: bondTraderUrl,
+    label: "Bond Trader",
+    description: "Open bond trader in a new tab",
+    icon: CircleDollarSign,
   },
 ];
 
